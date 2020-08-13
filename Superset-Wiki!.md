@@ -1,32 +1,6 @@
-<!-- Copy and paste the converted output. -->
-
-<!-----
-NEW: Check the "Suppress top comment" option to remove this info from the output.
-
-Conversion time: 1.373 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β29
-* Thu Aug 13 2020 15:47:30 GMT-0700 (PDT)
-* Source doc: Copy of Wiki
-* Tables are currently converted to HTML tables.
------>
-
-
-**Wiki**
-
 Apache Superset is an open-source software for data exploration and data visualization able to handle large amounts of data (big data). The application was developed by Airbnb and entered the Apache Incubator in 2017.
 
-**Superset Resource Link**
+## Superset Resource Link
 
 
 
@@ -36,21 +10,17 @@ Apache Superset is an open-source software for data exploration and data visuali
 *   Our [mailing list archives](https://lists.apache.org/list.html?dev@superset.apache.org). To subscribe, send an email to `dev-subscribe@superset.apache.org`
 *   [Join our Slack](https://join.slack.com/t/apache-superset/shared_invite/enQtNDMxMDY5NjM4MDU0LWJmOTcxYjlhZTRhYmEyYTMzOWYxOWEwMjcwZDZiNWRiNDY2NDUwNzcwMDFhNzE1ZmMxZTZlZWY0ZTQ2MzMyNTU)
 
-**Mailing list info (subscriber count excludes known archivers)**
+## Mailing list info (subscriber count excludes known archivers)
 
-**List name**
+### Lists
 
-commits@superset.apache.org
+* commits@superset.apache.org
+* dev@superset.apache.org
+* notifications@superset.apache.org
+* private@superset.apache.org
+* user@superset.apache.org
 
-dev@superset.apache.org
-
-notifications@superset.apache.org
-
-private@superset.apache.org
-
-user@superset.apache.org
-
-**PPMC**
+## PPMC
 
 
 <table>
@@ -355,9 +325,7 @@ user@superset.apache.org
 
 
 
-## **Release**
-
-
+## Releases
 
 *   [..](https://dist.apache.org/repos/dist/release/incubator/)
 *   [0.34.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.34.0/)
@@ -366,4 +334,5 @@ user@superset.apache.org
 *   [0.35.1/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.1/)
 *   [0.35.2/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.2/)
 *   [0.36.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.36.0/)
+*   [0.37.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.0/)
 *   [KEYS](https://dist.apache.org/repos/dist/release/incubator/superset/KEYS)
