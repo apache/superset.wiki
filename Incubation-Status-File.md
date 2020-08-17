@@ -15,15 +15,15 @@ Superset is an enterprise-ready web application for data exploration, data visua
 *    2017-05-02 Project enters incubation
 *    ….
 *    2019-08-28 [Release Apache Superset (incubating) version 0.34.0](https://lists.apache.org/thread.html/da4cf476982d4090b404de484bb092a9b1bb971b5633a57a4a55a874%40%3Cdev.superset.apache.org%3E)
-*    2019-08-30 N[ew Superset committer Erik Ritter](https://lists.apache.org/thread.html/71b46d32c6ceced427a02ed120df106f1fd606116dc9a75d53b47cfc%40%3Cdev.superset.apache.org%3E)
-*    2019-09-27 N[ew Superset committer & PPMC Daniel Gaspar](https://lists.apache.org/thread.html/06fbe269bac9f1c557f8eb42db9dc8b0571910dab9c93ae1e9b97844%40%3Cdev.superset.apache.org%3E)
+*    2019-08-30 [New Superset committer Erik Ritter](https://lists.apache.org/thread.html/71b46d32c6ceced427a02ed120df106f1fd606116dc9a75d53b47cfc%40%3Cdev.superset.apache.org%3E)
+*    2019-09-27 [New Superset committer & PPMC Daniel Gaspar](https://lists.apache.org/thread.html/06fbe269bac9f1c557f8eb42db9dc8b0571910dab9c93ae1e9b97844%40%3Cdev.superset.apache.org%3E)
 *    2019-11-18 [Release Apache Superset (incubating) version 0.35.0](https://lists.apache.org/thread.html/6e684248532553d8b6d0a80e6b049350bf16a86ecc1e58872da2fb62%40%3Cdev.superset.apache.org%3E)
 *    2020-01-02 [New committer and PMC member: Craig Rueda](https://lists.apache.org/thread.html/02fa76fd13c1350c7eb3feb1cee2d5f0242974622620f16edbe87419%40%3Cdev.superset.apache.org%3E)
 *    2020-01-31 [New PPMC member Ville Brofeldt](https://lists.apache.org/thread.html/r0350b7f05c43663bec9913346e7f3c034f573c31ffd88bbdf316c131%40%3Cdev.superset.apache.org%3E)
-*    2020--2-26  N[ew committer & PPMC member: Evan Rusackas](https://lists.apache.org/thread.html/raed94213e8e905effa0fa0c80d6fac5a5ac02ee3876e2ff364d16f3b%40%3Cdev.superset.apache.org%3E)
+*    2020-02-26 [New committer & PPMC member: Evan Rusackas](https://lists.apache.org/thread.html/raed94213e8e905effa0fa0c80d6fac5a5ac02ee3876e2ff364d16f3b%40%3Cdev.superset.apache.org%3E)
 *    2020-05-13 [New IPMC member Bogdan Kyryliuk](https://lists.apache.org/thread.html/rb3f0fe5e8281f549fad88402ad35ffdaef08796e636b12129ea80303%40%3Cdev.superset.apache.org%3E)
 *    2020-05-26 [Apache Superset (Incubating) version 0.36.0 Released](https://lists.apache.org/thread.html/r1f95755f1c6648154b087638c6858b451255c9db9ec9693c8a96b45b%40%3Cdev.superset.apache.org%3E)
-*    2020 - 06-25 [New committer and PPMC member: Will Barrett](https://lists.apache.org/thread.html/r5075c70d9a4d1acd1b72611d1ea0bf009b2e78e399cc21b2a7925e6f%40%3Cdev.superset.apache.org%3E), [Jesse Yang](https://lists.apache.org/thread.html/rc37c81a274780c83bc92acce85ec031cf709ff8cfa99465405bbfcbe%40%3Cdev.superset.apache.org%3E)
+*    2020-06-25 [New committer and PPMC member: Will Barrett](https://lists.apache.org/thread.html/r5075c70d9a4d1acd1b72611d1ea0bf009b2e78e399cc21b2a7925e6f%40%3Cdev.superset.apache.org%3E), [Jesse Yang](https://lists.apache.org/thread.html/rc37c81a274780c83bc92acce85ec031cf709ff8cfa99465405bbfcbe%40%3Cdev.superset.apache.org%3E)
 
 
 ## Project info
