@@ -171,7 +171,7 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Max
    </td>
-   <td>(Preset)
+   <td>Beauchemin
    </td>
   </tr>
   <tr>
