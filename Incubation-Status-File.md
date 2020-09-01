@@ -841,7 +841,7 @@ _Item assignment is shown by the Apache id._ _Completed tasks are shown by the c
    </td>
   </tr>
   <tr>
-   <td>Done
+   <td>2020-09-01
    </td>
    <td>Check and make sure that for all code included with the distribution that is not under the Apache license, we have the right to combine with Apache-licensed code and redistribute.
 <p>
@@ -849,7 +849,7 @@ _Item assignment is shown by the Apache id._ _Completed tasks are shown by the c
    </td>
   </tr>
   <tr>
-   <td>Done
+   <td>2020-09-01
    </td>
    <td>Check and make sure that all source code distributed by the project is covered by one or more of the following approved licenses: Apache, BSD, Artistic, MIT/X, MIT/W3C, MPL 1.1, or something with essentially the same terms.
 <p>
