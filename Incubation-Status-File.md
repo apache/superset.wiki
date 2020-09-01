@@ -687,7 +687,7 @@ _Item assignment is shown by the Apache id._ _Completed tasks are shown by the c
   <tr>
    <td>Done
    </td>
-   <td>Make sure that the requested project name does not already exist. <a href="http://www.apache.org/foundation/marks/naming.html">Please follow the guide to ensure a suitable project/product name.</a>
+   <td>Make sure that the requested project name does not already exist.  <a href="https://issues.apache.org/jira/browse/PODLINGNAMESEARCH-173">PODLINGNAMESEARCH-173</a>
    </td>
   </tr>
   <tr>
