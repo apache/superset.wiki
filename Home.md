@@ -20,7 +20,7 @@ Apache Superset is an open-source software for data exploration and data visuali
 * private@superset.apache.org
 * user@superset.apache.org
 
-## PPMC
+## PMC
 
 
 <table>
@@ -335,4 +335,7 @@ Apache Superset is an open-source software for data exploration and data visuali
 *   [0.35.2/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.2/)
 *   [0.36.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.36.0/)
 *   [0.37.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.0/)
+*   [0.37.1/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.1/)
+*   [0.37.2/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.2/)
+*   [0.38.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.38.0/)
 *   [KEYS](https://dist.apache.org/repos/dist/release/incubator/superset/KEYS)
