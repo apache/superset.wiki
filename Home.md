@@ -321,6 +321,16 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Chauhan
    </td>
   </tr>
+  <tr>
+   <td>Committer
+   </td>
+   <td>benceorlai
+   </td>
+   <td>Bence
+   </td>
+   <td>Orlai
+   </td>
+  </tr>
 </table>
 
 
