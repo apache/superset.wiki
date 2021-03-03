@@ -1,28 +1,18 @@
 Apache Superset is an open-source software for data exploration and data visualization able to handle large amounts of data (big data). The application was developed by Airbnb and entered the Apache Incubator in 2017.
-
 ## Superset Resource Link
-
-
-
 *   Versioned versions of this documentation: [https://readthedocs.org/projects/apache-superset/](https://readthedocs.org/projects/apache-superset/)
-*   [Superset’s Github](https://github.com/apache/incubator-superset), note that [we use Github for issue tracking](https://github.com/apache/incubator-superset/issues)
-*   Superset’s [contribution guidelines](https://github.com/apache/incubator-superset/blob/master/CONTRIBUTING.md) and [code of conduct](https://github.com/apache/incubator-superset/blob/master/CODE_OF_CONDUCT.md) on Github.
+*   [Superset's Github](https://github.com/apache/superset), note that [we use Github for issue tracking](https://github.com/apache/superset/issues)
+*   Superset's [contribution guidelines](https://github.com/apache/superset/blob/master/CONTRIBUTING.md) and [code of conduct](https://github.com/apache/superset/blob/master/CODE_OF_CONDUCT.md) on Github.
 *   Our [mailing list archives](https://lists.apache.org/list.html?dev@superset.apache.org). To subscribe, send an email to `dev-subscribe@superset.apache.org`
 *   [Join our Slack](https://join.slack.com/t/apache-superset/shared_invite/enQtNDMxMDY5NjM4MDU0LWJmOTcxYjlhZTRhYmEyYTMzOWYxOWEwMjcwZDZiNWRiNDY2NDUwNzcwMDFhNzE1ZmMxZTZlZWY0ZTQ2MzMyNTU)
-
 ## Mailing list info (subscriber count excludes known archivers)
-
 ### Lists
-
 * commits@superset.apache.org
 * dev@superset.apache.org
 * notifications@superset.apache.org
 * private@superset.apache.org
 * user@superset.apache.org
-
 ## PMC
-
-
 <table>
   <tr>
    <td>
@@ -225,11 +215,7 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
   </tr>
 </table>
-
-
 **Committer**
-
-
 <table>
   <tr>
    <td>Committer
@@ -332,20 +318,19 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
   </tr>
 </table>
-
-
-
 ## Releases
-
-*   [..](https://dist.apache.org/repos/dist/release/incubator/)
-*   [0.34.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.34.0/)
-*   [0.34.1/](https://dist.apache.org/repos/dist/release/incubator/superset/0.34.1/)
-*   [0.35.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.0/)
-*   [0.35.1/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.1/)
-*   [0.35.2/](https://dist.apache.org/repos/dist/release/incubator/superset/0.35.2/)
-*   [0.36.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.36.0/)
-*   [0.37.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.0/)
-*   [0.37.1/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.1/)
-*   [0.37.2/](https://dist.apache.org/repos/dist/release/incubator/superset/0.37.2/)
-*   [0.38.0/](https://dist.apache.org/repos/dist/release/incubator/superset/0.38.0/)
-*   [KEYS](https://dist.apache.org/repos/dist/release/incubator/superset/KEYS)
+*   [..](https://dist.apache.org/repos/dist/release/superset/)
+*   [0.34.0/](https://dist.apache.org/repos/dist/release/superset/0.34.0/)
+*   [0.34.1/](https://dist.apache.org/repos/dist/release/superset/0.34.1/)
+*   [0.35.0/](https://dist.apache.org/repos/dist/release/superset/0.35.0/)
+*   [0.35.1/](https://dist.apache.org/repos/dist/release/superset/0.35.1/)
+*   [0.35.2/](https://dist.apache.org/repos/dist/release/superset/0.35.2/)
+*   [0.36.0/](https://dist.apache.org/repos/dist/release/superset/0.36.0/)
+*   [0.37.0/](https://dist.apache.org/repos/dist/release/superset/0.37.0/)
+*   [0.37.1/](https://dist.apache.org/repos/dist/release/superset/0.37.1/)
+*   [0.37.2/](https://dist.apache.org/repos/dist/release/superset/0.37.2/)
+*   [0.38.0/](https://dist.apache.org/repos/dist/release/superset/0.38.0/)
+*   [0.38.1/](https://dist.apache.org/repos/dist/release/superset/0.38.1)
+*   [1.0.0/](https://dist.apache.org/repos/dist/release/superset/1.0.0/)
+*   [1.0.1/](https://dist.apache.org/repos/dist/release/superset/1.0.1/)
+*   [KEYS](https://dist.apache.org/repos/dist/release/superset/KEYS)
