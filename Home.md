@@ -318,6 +318,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
   </tr>
 </table>
+
+
 ## Releases
 *   [..](https://dist.apache.org/repos/dist/release/superset/)
 *   [0.34.0/](https://dist.apache.org/repos/dist/release/superset/0.34.0/)
