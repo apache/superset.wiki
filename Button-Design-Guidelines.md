@@ -14,7 +14,7 @@ Each button variant has three styles:
  2. Icon+text
  3. Icon only
 
-
+![Frame 226 (1)](https://user-images.githubusercontent.com/812905/114468943-19cf7b80-9ba1-11eb-8038-0baa30bdb651.png)
 
 Primary buttons have a fourth style
 4. dropdown.
