@@ -55,11 +55,13 @@ In a button that uses an icon and text, position the icon to the left of the tex
 **Button groups** 
 Group buttons that have a relationship. Too many calls to action will overwhelm and confuse users so they should be avoided. Even secondary buttons can have too much visual weight. It is recommended to use tertiary or ghost buttons in layouts with more than three calls to action.
 
-All buttons in a button group should try to use the same style. There may be cases where a combination of styles are used in the same button group as long as all actions are clear to users.
-
 ![Frame 284](https://user-images.githubusercontent.com/812905/114472306-d37d1b00-9ba6-11eb-9dc9-b0ed37c3d0e9.png)
 
 ![Frame 269](https://user-images.githubusercontent.com/812905/114472303-d1b35780-9ba6-11eb-9f2f-b6c89121b0b6.png)
+
+All buttons in a button group should try to use the same style. There may be cases where a combination of styles are used in the same button group as long as all actions are clear to users.
+
+![Frame 281](https://user-images.githubusercontent.com/812905/114472544-46869180-9ba7-11eb-908f-cc89fb9826aa.png)
 
 **Order**
 You don’t necessarily need to use the buttons in the order that their labels imply. For example, you don’t always need to use the secondary button as the second button in your layout. The most important thing is to establish a visual hierarchy between the buttons in your UI. Keep these best practices in mind.
@@ -67,6 +69,7 @@ You don’t necessarily need to use the buttons in the order that their labels i
 **Spacing**
 In a button group, buttons should be spaced 8px away from each other vertically or horizontally.
 
+![Frame 274](https://user-images.githubusercontent.com/812905/114472543-45edfb00-9ba7-11eb-8613-dc2183c097b2.png)
 
 ### Content
 
@@ -75,4 +78,4 @@ Button labels need to be clear and predictable. Button labels should clearly ind
 
 There are exceptions to this rule for situations in which button length could cause problems in compact UIs or negatively impact translation, but the {verb} + {noun} formula is still best practice.
 
-![Button design guidelines](https://user-images.githubusercontent.com/60786102/110520061-dc1f9480-80c2-11eb-910c-2722f55912db.jpg)
+![Frame 267](https://user-images.githubusercontent.com/812905/114472541-45556480-9ba7-11eb-9dc1-ea6296a04092.png)
