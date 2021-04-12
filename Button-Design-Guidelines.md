@@ -57,5 +57,4 @@ Button labels need to be clear and predictable. Button labels should clearly ind
 
 There are exceptions to this rule for situations in which button length could cause problems in compact UIs or negatively impact translation, but the {verb} + {noun} formula is still best practice.
 
-Some images/examples will accompany the copy in the wiki
 ![Button design guidelines](https://user-images.githubusercontent.com/60786102/110520061-dc1f9480-80c2-11eb-910c-2722f55912db.jpg)
