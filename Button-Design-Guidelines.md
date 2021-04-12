@@ -39,12 +39,16 @@ Buttons communicate actions that users can take. Do not use for navigations, ins
 The button text is always centered. By default Superset uses the Label style for all button labels. If a text label is not used, an icon should be present to signify what the button does.
 In a button that uses an icon and text, position the icon to the left of the text.
 
+![Anatomy](https://user-images.githubusercontent.com/812905/114472012-6073a480-9ba6-11eb-90fe-65e61fd68ca3.png)
+
 **Button size**
 • The default button size is 160/32 (width/height). 
 • The button width can get smaller if the space it needs to occupy is less than the default size. The minimum padding in this case is 8px around the text.
 • The text is 11px, Inter, Medium and all caps
 • The corners have a rounded radii of 4px 
 • Ideally try to use the default button size for all use cases unless the parent container is less than the default button width.
+
+![Group 66](https://user-images.githubusercontent.com/812905/114472172-a0d32280-9ba6-11eb-8ce0-78f31439e84b.png)
 
 **Button groups** 
 Group buttons that have a relationship. Too many calls to action will overwhelm and confuse users so they should be avoided. Even secondary buttons can have too much visual weight. It is recommended to use tertiary or ghost buttons in layouts with more than three calls to action.
