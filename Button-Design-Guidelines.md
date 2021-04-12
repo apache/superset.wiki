@@ -6,11 +6,15 @@
 3. Tertiary
 4. Destructive
 
+![Frame 226](https://user-images.githubusercontent.com/812905/114468432-53ec4d80-9ba0-11eb-9ecf-4c4c6da37432.png)
+
 **Button styles:**
 Each button variant has three styles:
  1. Text
  2. Icon+text
  3. Icon only
+
+
 
 Primary buttons have a fourth style
 4. dropdown.
