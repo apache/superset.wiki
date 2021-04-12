@@ -23,10 +23,14 @@ Primary buttons have a fourth style
 Buttons communicate actions that users can take. Do not use for navigations, instead use links.
 
 **Purpose**
-1. Primary - Main call to action, just 1 per page not including modals or main headers
-2. Secondary - Secondary actions, always in conjunction with a primary
-3. Tertiary - For less prominent actions; tertiary buttons can be used in isolation  or paired with a primary button when there are multiple calls to action.
-4. Destructive - For actions that could have destructive effects on the user’s data  (for example, delete or remove)
+
+| example | description |
+| ------- | ----------- |
+| ![Primary](https://user-images.githubusercontent.com/812905/114471863-22768080-9ba6-11eb-89dd-28f433d6a3f6.png) | Primary - Main call to action, just 1 per page not including modals or main headers |
+| ![Secondary](https://user-images.githubusercontent.com/812905/114471875-260a0780-9ba6-11eb-94f2-9c3a6fd8cf11.png) | Secondary - Secondary actions, always in conjunction with a primary |
+| ![Tertiary](https://user-images.githubusercontent.com/812905/114471882-299d8e80-9ba6-11eb-92bf-c993b98338f7.png) | Tertiary - For less prominent actions; tertiary buttons can be used in isolation  or paired with a primary button when there are multiple calls to action. |
+| ![Destructive](https://user-images.githubusercontent.com/812905/114471887-2acebb80-9ba6-11eb-95f8-05dd67c9c69a.png) | Destructive - For actions that could have destructive effects on the user’s data  (for example, delete or remove) |
+
 
 
 ### Format
