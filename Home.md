@@ -1,4 +1,4 @@
-Apache Superset is an open-source software for data exploration and data visualization able to handle large amounts of data (big data). The application was developed by Airbnb and entered the Apache Incubator in 2017.
+Apache Superset is an open-source software for data exploration and data visualization able to handle large amounts of data (big data). The application was developed by Airbnb, entered the Apache Incubator in 2017, and graduated to an Apache Software Foundation Top Level Project in November of 2020.
 ## Superset Resource Link
 *   Versioned versions of this documentation: [https://readthedocs.org/projects/apache-superset/](https://readthedocs.org/projects/apache-superset/)
 *   [Superset's Github](https://github.com/apache/superset), note that [we use Github for issue tracking](https://github.com/apache/superset/issues)
