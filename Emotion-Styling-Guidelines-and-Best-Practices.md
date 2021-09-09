@@ -1,15 +1,17 @@
 
 # Emotion Styling Guidelines
 
-**DO** use `styled` when you want to include additional (nested) class selectors in your styles
-**DO** use `styled` components when you intend to export a styled component for re-use elsewhere 
-**DO** use `css` when you want to amend/merge sets of styles compositionally
-**DO** use `css` when you're making a small, or single-use set of styles for a component
-**DO** move your style definitions for the `css` prop to an external variable when they get long
-**DO** prefer tagged template literals (`css={css...`) over style objects wherever possible for maximum style portability/consistency (note: typescript support may be diminished, but IDE plugins like [this](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components) make life easy)
+## DO these things:
+* **DO** use `styled` when you want to include additional (nested) class selectors in your styles
+* **DO** use `styled` components when you intend to export a styled component for re-use elsewhere 
+* **DO** use `css` when you want to amend/merge sets of styles compositionally
+* **DO** use `css` when you're making a small, or single-use set of styles for a componen
+* **DO** move your style definitions for the `css` prop to an external variable when they get long
+* **DO** prefer tagged template literals (`css={css...`) over style objects wherever possible for maximum style portability/consistency (note: typescript support may be diminished, but IDE plugins like [this](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components) make life easy)
 
-**DO NOT** use `styled` for small, single-use style tweaks that would be easier to read/review if they were inline
-**DO NOT** export incomplete AntD components (make sure all their compound components are exported)
+## DON'T do these things:
+* **DON'T** use `styled` for small, single-use style tweaks that would be easier to read/review if they were inline
+* **DON'T** export incomplete AntD components (make sure all their compound components are exported)
 
 # Emotion Tips and Strategies
 The first thing to consider when adding styles to an element is how much you think a style might be reusable in other areas of Superset. Always err on the side of reusability here. Nobody wants to chase styling inconsistencies, or try to debug little endless overrides scattered around the codebase. The more we can consolidate, the less will have to be figured out by those who follow. Reduce, reuse, recycle.
