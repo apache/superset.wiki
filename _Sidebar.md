@@ -1,3 +1,4 @@
 ## Superset Wiki Key Pages
 * [Wiki Home](https://github.com/apache/superset/wiki)
 * [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
+* [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
