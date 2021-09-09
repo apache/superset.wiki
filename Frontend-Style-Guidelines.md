@@ -4,7 +4,8 @@ This is list of statements that describe how we do frontend development in Super
 - We use React for building components, and Redux to manage app/global state.
 - We prefer functional components to class components, and use hooks for local component state.
 - We use Ant Design components from our component library whenever possible, only building our own custom components when it's required.
-- We use [@emotion](https://emotion.sh/docs/introduction) to provide styling for our components, co-locating styling within component files. See: [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices) 
+- We use [@emotion](https://emotion.sh/docs/introduction) to provide styling for our components, co-locating styling within component files.
+  - See: [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices) 
 - We use Jest for unit tests, React Testing Library for component tests, and Cypress for end to end tests.
 - We add tests for every new component or file added to the frontend.
 - We organize our repo so similar files live near each other, and tests are co-located with the files they test.
