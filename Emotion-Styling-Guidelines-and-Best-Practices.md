@@ -78,7 +78,7 @@ function SuperComplicatedComponent(props) {
 
 ```
 
-### The `css` prop, in reality, shares all the same styling capabilities as `styled` but it does have some particular use cases that jump out as sensible. For example if you just want to style one element in your component, you could add the styles inline like so:
+The `css` prop, in reality, shares all the same styling capabilities as `styled` but it does have some particular use cases that jump out as sensible. For example, if you just want to style one element in your component, you could add the styles inline like so:
 
 ```js
 function SomeFanciness(props) {
