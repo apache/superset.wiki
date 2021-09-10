@@ -231,5 +231,5 @@ export const Foo = Object.assign(AntdFoo, {
   Bar: StyledBar,
 });
 ```
-You can then import this customized `Foo` and use `Foo.Bar` as expected. You should probably save your creation in `src/common/components` for maximum reusability, and add a Storybook entry so future engineers can view your creation, and designers can better understand how it fits the Superset Design System.
+You can then import this customized `Foo` and use `Foo.Bar` as expected. You should probably save your creation in `src/components` for maximum reusability, and add a Storybook entry so future engineers can view your creation, and designers can better understand how it fits the Superset Design System.
 
