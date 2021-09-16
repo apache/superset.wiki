@@ -8,12 +8,14 @@
 * **DO** use `css` when you're making a small, or single-use set of styles for a component
 * **DO** move your style definitions for the `css` prop to an external variable when they get long
 * **DO** prefer tagged template literals (`css={css...`) over style objects wherever possible for maximum style portability/consistency (note: typescript support may be diminished, but IDE plugins like [this](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components) make life easy)
+* **DO** use `useTheme` to get theme variables. `withTheme` should be only used for wrapping legacy Class-based components.
 
 ## DON'T do these things:
 * **DON'T** use `styled` for small, single-use style tweaks that would be easier to read/review if they were inline
 * **DON'T** export incomplete AntD components (make sure all their compound components are exported)
 
 # Emotion Tips and Strategies
+
 The first thing to consider when adding styles to an element is how much you think a style might be reusable in other areas of Superset. Always err on the side of reusability here. Nobody wants to chase styling inconsistencies, or try to debug little endless overrides scattered around the codebase. The more we can consolidate, the less will have to be figured out by those who follow. Reduce, reuse, recycle.
 
 ## When to use `css` or `Styled`
@@ -21,7 +23,7 @@ In short, either works for just about any use case! And you’ll see them used s
 
 A good use of `styled` syntax if you want to re-use a styled component. In other words, if you wanted to export flavors of a component for use, like so:
 
-```js
+```jsx
 const StatusThing = styled.div`
   padding: 10px;
   border-radius: 10px;
@@ -51,8 +53,7 @@ export const TerribleThing = styled(StatusThing)`
 
 You can also use `styled` when you’re building a bigger component, and just want to have some custom bits for internal use in your JSX. For example:
 
-```js
-
+```jsx
 const SeparatorOnlyUsedInThisComponent = styled.hr`
   height: 12px;
   border: 0;
@@ -124,29 +125,37 @@ function FakeGlobalNav(props) {
 ```
 
 ## `css` tips and tricks
+
 Using the `theme` 
 
 ### `css` lets you write actual CSS
+
 By default the `css`prop uses the object syntax with JS style definitions, like so:
-```js
+
+```jsx
 <div css={{
   borderRadius: 10;
   marginTop: 10;
   backgroundColor: `#00FF00`
 }}>Howdy</div>
 ```
+
 But you can use the `css` interpolator as well to get away from icky JS styling syntax. Doesn’t this look cleaner?
-```js
+
+```jsx
 <div css={css`
   border-radius: 10px;
   margin-top: 10px;
   background-color: `#00FF00`;
 `}>Howdy</div>
 ```
+
 You might say “whatever… I can read and write JS syntax just fine.” Well, that’s great. But… let’s say you’re migrating in some of our legacy LESS styles… now it’s copy/paste! Or if you want to migrate to or from `styled` syntax… also copy/paste!
 
 ### You can combine `css` definitions with array syntax
+
 You can use multiple groupings of styles with the `css` interpolator, and combine/override them in array syntax, like so:
+
 ```js
 function AnotherSillyExampe(props) {
   const shadowedCard = css`
@@ -191,6 +200,7 @@ const SuperCard = styled.div`
 Then just use the component as `<SuperCard>Some content</SuperCard>` or with the (potentially dynamic) prop:  `<SuperCard cutout>Some content</SuperCard>` 
 
 ## Styled component tips
+
 ### No need to use `theme` the hard way:
 It’s very tempting (and commonly done) to use the `theme`  prop inline in the template literal like so:
 ```js
