@@ -2,3 +2,4 @@
 * [Wiki Home](https://github.com/apache/superset/wiki)
 * [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
 * [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
+  * [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices)
