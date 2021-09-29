@@ -23,6 +23,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Last name
    </td>
+   <td>Status
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -32,6 +34,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Aaron
    </td>
    <td>Suddjian
+   </td>
+   <td>Active
    </td>
   </tr>
  <tr>
@@ -43,6 +47,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Miran
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -52,6 +58,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Beto
    </td>
    <td>Dealmeida
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -83,6 +91,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Rueda
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -103,6 +113,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Ritter
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -113,6 +125,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Rusackas
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -122,6 +136,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Grace
    </td>
    <td>Guo
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -143,6 +159,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Yang
    </td>
+   <td>Active
+   </td>
   </tr>
  <tr>
    <td>PPMC
@@ -153,6 +171,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Chen
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -161,7 +181,9 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Phillip
    </td>
-   <td>Chen
+   <td>Dotson
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -172,6 +194,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>John
    </td>
    <td>Bodley
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -193,6 +217,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Beauchemin
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -202,6 +228,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Michelle
    </td>
    <td>Thomas
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -223,6 +251,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    </td>
    <td>Dupree
    </td>
+   <td>Active
+   </td>
   </tr>
   <tr>
    <td>PPMC
@@ -232,6 +262,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Ville
    </td>
    <td>Brofeldt
+   </td>
+   <td>Active
    </td>
   </tr>
   <tr>
@@ -252,6 +284,8 @@ Apache Superset is an open-source software for data exploration and data visuali
    <td>Yongjie
    </td>
    <td>Zhao
+   <td>Active
+   </td>
    </td>
   </tr>
 </table>
