@@ -1,4 +1,4 @@
-# Testing Guidelines
+# Testing Guidelines and Best Practices
 
 We feel that tests are an important part of a feature and not an additional or optional effort. That's why we colocate test files with functionality and sometimes write tests upfront to help validate requirements and shape the API of our components. Every new component or file added should have an associated test file with the `.test` extension.
 
