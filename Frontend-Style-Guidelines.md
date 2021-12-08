@@ -11,7 +11,7 @@ This is a list of statements that describe how we do frontend development in Sup
 - We organize our repo so similar files live near each other, and tests are co-located with the files they test.
 - We prefer small, easily testable files and components.
 - We use ESLint and Prettier to automatically fix lint errors and format the code.
-  - We do not debate code formatting style in PRs, instead of relying on automated tooling to enforce it.
+  - We do not debate code formatting style in PRs, instead relying on automated tooling to enforce it.
   - If there’s not a linting rule, we don’t have a rule!
 
 ## References
