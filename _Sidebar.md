@@ -4,3 +4,5 @@
 * [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
   * [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices)
   * [Testing Guidelines and Best Practices](https://github.com/apache/superset/wiki/Testing-Guidelines-and-Best-Practices)
+* [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
+
