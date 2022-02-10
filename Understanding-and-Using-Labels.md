@@ -1,6 +1,6 @@
 # Understanding Labels
 
-Labels use namespaces to help with filtering and discovering issues, PRs and discussions. These namespaces correspond to logical objects of the application or sections, such as `home`, `dashboard`, `explore`, and others. Namespaces can also represent departments such as actions such as `need:more-info`.
+Labels use namespaces to help with filtering and discovering issues, PRs and discussions. These namespaces correspond to logical objects of the application or sections, such as `home`, `dashboard`, `explore`, and others. Namespaces can also represent actions such as `need:more-info`.
 
 ## Using Labels
 
