@@ -6,7 +6,7 @@ Labels use namespaces to help with filtering and discovering issues, PRs and dis
 
 Always search for existing labels. There are over 400 labels available and it's very probable that the label that you are looking for already exists.
 
-Creating new labels should only be necessary if the existing labels do not provide enough context and if you foresee that the new label will be heavily used in the future. In any other case just use the namespace / catch-all labels, such as `dashboard`. You can find all the namespaces by searching for the word _Namespace_ on the [Labels Page](https://github.com/apache/superset/labels).
+Creating new labels should only be necessary if the existing labels do not provide enough context and if you foresee that the new label will be heavily used in the future. In any other case just use the namespace / catch-all labels, such as `dashboard`, `viz:charts`, `explore`, etc. You can find all the namespaces by searching for the word _Namespace_ on the [Labels Page](https://github.com/apache/superset/labels).
 
 Below are outlined some of the most relevant namespaces that are currently in use.
 
@@ -15,10 +15,6 @@ Below are outlined some of the most relevant namespaces that are currently in us
 #### `rush!`
 
 Requires immediate attention.
-
-#### `.security`
-
-Anything related to security, including `.security:vulnerability`, `.security:AUTH`. Usually require priority.
 
 #### `.pinned`
 
