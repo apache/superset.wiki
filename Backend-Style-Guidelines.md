@@ -11,6 +11,7 @@ This is a list of statements that describe how we do backend development in Supe
 - We use sqlalchemy to access both Superset's application database, and users' analytics databases.
 - We make changes backwards compatible whenever possible.
   - If a change cannot be made backwards compatible, it goes into a major release.
+  - See: [Proposal For Semantic Versioning](https://github.com/apache/superset/issues/12566)
 - We use Swagger for API documentation, with docs written inline on the API endpoint code.
 - We prefer thin ORM models, putting shared functionality in other utilities.
 - Several linters/checkers are used to maintain consistent code style and type safety: pylint, pypy, black, isort.
