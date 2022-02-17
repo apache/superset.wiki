@@ -9,7 +9,6 @@ This is a list of statements that describe how we do backend development in Supe
 - We add tests for every new piece of functionality added to the backend.
 - We use pytest fixtures to share setup between tests.
 - We use sqlalchemy to access both Superset's application database, and users' analytics databases.
-- We write DB migrations so that they can be run without any downtime.
 - We make changes backwards compatible whenever possible.
   - If a change cannot be made backwards compatible, it goes into a major release.
 - We use Swagger for API documentation, with docs written inline on the API endpoint code.
