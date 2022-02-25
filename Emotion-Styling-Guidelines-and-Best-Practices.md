@@ -6,7 +6,7 @@
 * **DO** use `styled` components when you intend to export a styled component for re-use elsewhere 
 * **DO** use `css` when you want to amend/merge sets of styles compositionally
 * **DO** use `css` when you're making a small, or single-use set of styles for a component
-* **DO** move your style definitions for the `css` prop to an external variable when they get long
+* **DO** move your style definitions from direct usage in the `css` prop to an external variable when they get long
 * **DO** prefer tagged template literals (`css={css...`) over style objects wherever possible for maximum style portability/consistency (note: typescript support may be diminished, but IDE plugins like [this](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components) make life easy)
 * **DO** use `useTheme` to get theme variables. `withTheme` should be only used for wrapping legacy Class-based components.
 
