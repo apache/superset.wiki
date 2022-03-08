@@ -39,7 +39,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * John Bodley (john-bodley)
 * Krist Wongsuphasawat (kristw)
 * Max Beauchemin (mistercrunch)
-* Michael Molina (michael-s-molina)
+* Michael S. Molina (michael-s-molina)
 * Michelle Thomas (michellethomas)
 * Nishant Bangarwa (nishantmonu51)
 * Lily Kuang
