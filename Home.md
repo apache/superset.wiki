@@ -25,6 +25,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * Chris Williams (williaster)
 * Craig Rueda (craig-rueda)
 * Daniel Gaspar (dpgaspar)
+* Diego Pucci (geido)
 * Elizabeth Thompson (eschutho)
 * Erik Ritter (etr2460)
 * Evan Rusackas (rusackas)
@@ -38,6 +39,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * John Bodley (john-bodley)
 * Krist Wongsuphasawat (kristw)
 * Max Beauchemin (mistercrunch)
+* Michael Molina (michael-s-molina)
 * Michelle Thomas (michellethomas)
 * Nishant Bangarwa (nishantmonu51)
 * Lily Kuang
@@ -61,8 +63,6 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * Vyl Chiang (vylc)
 * Ashutosh Chauhan
 * Bence Orlai (benceorlai)
-* Michael Molina (michael-s-molina)
-* Diego Pucci (geido)
 * Sophie You (yousoph)
 * Simcha Shats (simcha90)
 * Arash Afghani
