@@ -1,5 +1,3 @@
-# Error message design guidelines
-
 ### Definition
 Interface errors appear when the application can’t do what the user wants, typically because:
 	•	The app technically fails to complete the request
