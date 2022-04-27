@@ -31,35 +31,52 @@ superset-frontend/src/components
 
 **Reference naming:** Use `PascalCase` for React components and `camelCase` for component instances
 
-**BAD:** `import mainNav from './MainNav;`
-**GOOD** `import MainNav from './MainNav;`
+**BAD:** 
+`import mainNav from './MainNav;`
 
-**BAD**: `const NavItem = <MainNav />;`
-**GOOD**: `const navItem = <MainNav />;`
+**GOOD** 
+`import MainNav from './MainNav;`
+
+**BAD**: 
+`const NavItem = <MainNav />;`
+
+**GOOD**: 
+`const navItem = <MainNav />;`
 
 **Component naming:** Use the file name as the component name
 
-**BAD**: `import MainNav from './MainNav/index';`
-**GOOD**:`import MainNav from './MainNav;`
+**BAD**: 
+`import MainNav from './MainNav/index';`
+
+**GOOD**:
+`import MainNav from './MainNav;`
 
 
 **Props naming:** Do not use DOM related props for different purposes
 
-**BAD**: `<MainNav style="big" />`
-**GOOD**: `<MainNav variant="big" />`
+**BAD**: 
+`<MainNav style="big" />`
+
+**GOOD**: 
+`<MainNav variant="big" />`
 
 **Importing dependencies:** Only import what you need
 
-**BAD**: `import * as React from "react";`
-**GOOD**: `import React, { useState } from "react";`
+**BAD**: 
+`import * as React from "react";`
+
+**GOOD**: 
+`import React, { useState } from "react";`
 
 
 **Default VS named exports:** As recommended by [Typescript](https://www.typescriptlang.org/docs/handbook/modules.html ), “If a module’s primary purpose is to house one specific export, then you should consider exporting it as a default export. This makes both importing and actually using the import a little easier”. If you’re exporting multiple objects, use named exports instead.
 
 _As a default export_
+
 `import MainNav from './MainNav';`
 
 _As a named export_
+
 `import { MainNav, SecondaryNav } from './Navbars;`
 
 **ARIA roles:** Always make sure you are writing accessible components by using the official [ARIA roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
