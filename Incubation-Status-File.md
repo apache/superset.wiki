@@ -577,14 +577,6 @@ If the project website and code repository are not yet setup, use the following 
   <tr>
    <td>
    </td>
-   <td>mengdie zhuang
-   </td>
-   <td>zmdivy90@gmail.com
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
    <td>jack pearson
    </td>
    <td>jack@sectorinsight.com.au
