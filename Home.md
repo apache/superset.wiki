@@ -15,29 +15,9 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * private@superset.apache.org
 * user@superset.apache.org
 
-
 ## Committer and PMC Members
 Full rosters are available [here](https://projects.apache.org/committee.html?superset)
 
 ## Releases
-*   [..](https://dist.apache.org/repos/dist/release/superset/)
-*   [0.34.0/](https://dist.apache.org/repos/dist/release/superset/0.34.0/)
-*   [0.34.1/](https://dist.apache.org/repos/dist/release/superset/0.34.1/)
-*   [0.35.0/](https://dist.apache.org/repos/dist/release/superset/0.35.0/)
-*   [0.35.1/](https://dist.apache.org/repos/dist/release/superset/0.35.1/)
-*   [0.35.2/](https://dist.apache.org/repos/dist/release/superset/0.35.2/)
-*   [0.36.0/](https://dist.apache.org/repos/dist/release/superset/0.36.0/)
-*   [0.37.0/](https://dist.apache.org/repos/dist/release/superset/0.37.0/)
-*   [0.37.1/](https://dist.apache.org/repos/dist/release/superset/0.37.1/)
-*   [0.37.2/](https://dist.apache.org/repos/dist/release/superset/0.37.2/)
-*   [0.38.0/](https://dist.apache.org/repos/dist/release/superset/0.38.0/)
-*   [0.38.1/](https://dist.apache.org/repos/dist/release/superset/0.38.1)
-*   [1.0.0/](https://dist.apache.org/repos/dist/release/superset/1.0.0/)
-*   [1.0.1/](https://dist.apache.org/repos/dist/release/superset/1.0.1/)
-*   [1.1.0/](https://dist.apache.org/repos/dist/release/superset/1.1.0/)
-*   [1.2.0](https://dist.apache.org/repos/dist/release/superset/1.2.0/)
-*   [1.3.0](https://dist.apache.org/repos/dist/release/superset/1.3.0/)
-*   [1.3.1](https://dist.apache.org/repos/dist/release/superset/1.3.1/)
-*   [1.3.2](https://dist.apache.org/repos/dist/release/superset/1.3.2/)
-*   [1.4.0](https://dist.apache.org/repos/dist/release/superset/1.4.0/)
-*   [KEYS](https://dist.apache.org/repos/dist/release/superset/KEYS)
+Latest completed/voted releases may be found [here](https://dist.apache.org/repos/dist/release/superset/)
+Release candidates and older releases may be found [here](https://github.com/apache/superset/releases)
