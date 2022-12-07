@@ -16,64 +16,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * user@superset.apache.org
 
 
-## PMC
-
-* Aaron	Suddjian (suddjian)
-* Amit Miran (amitmiran137)
-* Beto Dealmeida (betodealmeida)
-* Bogdan Kyryliuk (bkyryliuk)
-* Chris Williams (williaster)
-* Craig Rueda (craig-rueda)
-* Daniel Gaspar (dpgaspar)
-* Diego Pucci (geido)
-* Elizabeth Thompson (eschutho)
-* Erik Ritter (etr2460)
-* Evan Rusackas (rusackas)
-* Grace Guo (graceguo-supercat)
-* Jeff Feng (jfeng15)
-* Felix Cheung
-* Jesse Yang (ktmud)
-* Junlin Chen (junlincc)
-* Phillip Dotson (pkdotson)
-* Jim Jagielski
-* John Bodley (john-bodley)
-* Krist Wongsuphasawat (kristw)
-* Max Beauchemin (mistercrunch)
-* Michael S. Molina (michael-s-molina)
-* Michelle Thomas (michellethomas)
-* Nishant Bangarwa (nishantmonu51)
-* Lily Kuang
-* Tai Dupree (nytai)
-* Srini Kadamati (srinify)
-* Ville Brofeldt (villebro)
-* Will Barrett (willbarrett)
-* Yongjie Zhao (zhaoyongjie)
-
-## Committers
-
-* Mayur Newase
-* Sylvia Tomiyama
-* Fabian Menges
-* Hugh Miles
-* Kim Truong (khtroung)
-* Rob DiCiuccio
-* Serena Jiang (serenajiang)
-* Slim Bouguerra
-* Timi Fasubaa (timifasubaa)
-* Vyl Chiang (vylc)
-* Ashutosh Chauhan
-* Bence Orlai (benceorlai)
-* Sophie You (yousoph)
-* Simcha Shats (simcha90)
-* Arash Afghani
-* Bence Orlai
-* Christine Chambers
-* Kamil Gabryjelski
-* Jinghua Yao
-* Daniel Dai
-* Zuzana Vejrazkova
-* Kevin Williams
-* Moriah Kreeger
+Committer and PMC rosters are available [here](https://projects.apache.org/committee.html?superset)
 
 ## Releases
 *   [..](https://dist.apache.org/repos/dist/release/superset/)
