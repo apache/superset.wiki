@@ -8,7 +8,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 *   [Join our Slack](https://superset.apache.org/community)
 
 ## Mailing Lists
-To subscribe to Apache mailing lists, send an email to `list`-subscribe@superset.apache.org
+To subscribe to Apache mailing lists, send an email to `list`-subscribe@superset.apache.org, e.g. dev-subscribe@superset.apache.org
 ### Lists
 * commits@superset.apache.org
 * dev@superset.apache.org
