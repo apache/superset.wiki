@@ -16,7 +16,8 @@ Apache Superset is an open-source data exploration and visualization platform bu
 * user@superset.apache.org
 
 
-Committer and PMC rosters are available [here](https://projects.apache.org/committee.html?superset)
+## Committer and PMC Members
+Full rosters are available [here](https://projects.apache.org/committee.html?superset)
 
 ## Releases
 *   [..](https://dist.apache.org/repos/dist/release/superset/)
