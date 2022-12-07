@@ -19,5 +19,5 @@ Apache Superset is an open-source data exploration and visualization platform bu
 Full rosters are available [here](https://projects.apache.org/committee.html?superset)
 
 ## Releases
-Latest completed/voted releases may be found [here](https://dist.apache.org/repos/dist/release/superset/)
-Release candidates and older releases may be found [here](https://github.com/apache/superset/releases)
+* Latest completed/voted releases may be found [here](https://dist.apache.org/repos/dist/release/superset/)
+* Release candidates and older releases may be found [here](https://github.com/apache/superset/releases)
