@@ -1,6 +1,6 @@
 ## Superset Wiki Key Pages
 * [Wiki Home](https://github.com/apache/superset/wiki)
-  * [Committer Nomination Guidelines](https://github.com/apache/superset/wiki/Standards-for-evaluating-a-potential-Committer-to-the-Apache-Superset-project)
+  * [Committer Nomination/Removal Guidelines](https://github.com/apache/superset/wiki/Guidelines-for-promoting-Superset-Committers-to-the-Superset-PMC)
   * [PMC Nomination Guidelines](https://github.com/apache/superset/wiki/Guidelines-for-promoting-Committers-to-Superset-PMC)
 * [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
 * [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
