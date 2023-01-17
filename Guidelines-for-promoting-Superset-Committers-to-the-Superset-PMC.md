@@ -38,6 +38,13 @@ If a PMC member is deemed fit for removal, the PMC shall make best efforts to co
 
 PMC membership **shall** be audited annually, but **may** be audited up to once per quarter. This quarterly limit will allow people to have an adequate window to demonstrate engagement/participation in response to any pending removal actions. When an audit of the PMC has taken place, the auditor(s) shall notify the `private@` list that the audit took place (excluding any names/status of those being audited) so that the timing/cadence is known by all.
 
+### Onboarding/Offboarding PMC members
+When onboarding or offboarding a PMC member, they will gain or lose access to related platforms accordingly. Examples of such access may include:
+* Apache private@superset.apache.org email list
+* 1Password vaults
+* Private Slack channels (prefixed with `pmc-`
+* Security-related tooling (e.g. Trello)
+
 ___
 _History_: Proposed as [SIP-79](https://github.com/apache/superset/issues/18031) and voted in [here](https://lists.apache.org/thread/r4f0wxf5n0vwrnt5tbkrn0d3dymv8dz4)
 
