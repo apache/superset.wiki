@@ -32,7 +32,7 @@ As per Apache [guidelines](https://www.apache.org/dev/pmc.html), a PMC may have 
   * Active contribution to the codebase within the last six months
   * Active in discussions on the dev mailing list, Slack workspace, and/or GitHub within the last six months
   * Active in testing and voting on RCs within the past three release lifecycles
-  * Actively involved in reviewing/merging pull requests or triaging/labeling/supporting Github Issues within the last six months
+  * Actively involved in reviewing/merging pull requests or triaging/labeling/supporting GitHub Issues within the last six months
 
 If a PMC member is deemed fit for removal, the PMC shall make best efforts to contact them by email and other means (Slack, etc) and allow a minimum of 72 hours for them to send an email to the PMC (via the `private@` list) asking to remain on the PMC. Any such request will be considered a request for lazy consensus to remain on the PMC. If lazy consensus to remain can not be reached, a [VOTE] thread to remove the person shall be held. If no response contesting removal is received in the allotted 72 hour timeframe, they shall be removed, with the possibility of being reinstated at a later date by a new (re)nomination and [VOTE] thread. 
 
