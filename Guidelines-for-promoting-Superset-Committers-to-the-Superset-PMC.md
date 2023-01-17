@@ -29,10 +29,10 @@ To become a PMC member the committers should meet all *general prerequisites*. A
 As per Apache [guidelines](https://www.apache.org/dev/pmc.html), a PMC may have a process of removing inactive members, as long as that standard is applied consistently. Using the above standards for becoming a PMC member as a baseline, the following standards and process are hereby proposed for removing inactive members from the Superset PMC.
 
 * General requirements (meeting *none* of these will be considered grounds for removal)
-  * Active contribution to the codebase within the last 6 months
-  * Active in discussions on the dev mailing list, Slack workspace, and/or GitHub
-  * Active in testing and voting on RCs within the past 3 release lifecycles
-  * Actively involved in reviewing/merging pull requests or triaging/labeling/supporting Github Issues
+  * Active contribution to the codebase within the last six months
+  * Active in discussions on the dev mailing list, Slack workspace, and/or GitHub within the last six months
+  * Active in testing and voting on RCs within the past three release lifecycles
+  * Actively involved in reviewing/merging pull requests or triaging/labeling/supporting Github Issues within the last six months
 
 If a PMC member is deemed fit for removal, the PMC shall make best efforts to contact them by email and other means (Slack, etc) and allow a minimum of 72 hours for them to send an email to the PMC (via the `private@` list) asking to remain on the PMC. Any such request will be considered a request for lazy consensus to remain on the PMC. If lazy consensus to remain can not be reached, a [VOTE] thread to remove the person shall be held. If no response contesting removal is received in the allotted 72 hour timeframe, they shall be removed, with the possibility of being reinstated at a later date by a new (re)nomination and [VOTE] thread. 
 
