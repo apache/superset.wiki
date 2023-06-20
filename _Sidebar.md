@@ -8,4 +8,5 @@
   * [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices)
   * [Testing Guidelines and Best Practices](https://github.com/apache/superset/wiki/Testing-Guidelines-and-Best-Practices)
 * [Backend Style Guidelines](https://github.com/apache/superset/wiki/Backend-Style-Guidelines)
+  * [DAO Style Guidelines and Best Practices](https://github.com/apache/superset/wiki/DAO-Style-Guidelines-and-Best-Practices)
 * [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
