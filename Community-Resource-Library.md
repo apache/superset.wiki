@@ -24,6 +24,10 @@ Note: this is a new page - additional topics and links would be appreciated!
 ## Configuring Superset
 * [Feature Flags in Apache Superset and Preset](https://preset.io/blog/feature-flags-in-apache-superset-and-preset/)
 
+## Third Party Libraries
+
+* [Golang API Package](https://github.com/justmike1/goperset)
+
 ## Deploying Superset
 
 ## Releases
