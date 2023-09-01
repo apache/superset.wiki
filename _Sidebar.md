@@ -2,7 +2,7 @@
 * [Wiki Home](https://github.com/apache/superset/wiki)
 
 ### Community Resources
-  * [Community Resource Library](https://github.com/apache/superset/wiki/Communtity-Resource-Library)
+  * [Community Resource Library](https://github.com/apache/superset/wiki/Community-Resource-Library)
   * [Committer Nomination Guidelines](https://github.com/apache/superset/wiki/Standards-for-evaluating-a-potential-Committer-to-the-Apache-Superset-project)
   * [PMC Nomination/Removal Guidelines](https://github.com/apache/superset/wiki/Guidelines-for-promoting-Superset-Committers-to-the-Superset-PMC)
 
