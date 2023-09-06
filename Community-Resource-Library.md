@@ -26,7 +26,7 @@ Note: this is a new page - additional topics and links would be appreciated!
 
 ## Third Party Libraries
 
-* [Golang API Package](https://github.com/justmike1/goperset)
+* [Goperset - Golang API Package](https://github.com/justmike1/goperset)
 
 ## Deploying Superset
 
