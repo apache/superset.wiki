@@ -8,6 +8,7 @@
 
 ### Contribution Guidelines
 * [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
+* [Semantic Versioning](https://github.com/apache/superset/wiki/Semantic-Versioning)
 * [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
   * [Component Style Guidelines and Best Practices](https://github.com/apache/superset/wiki/Component-Style-Guidelines-and-Best-Practices)
   * [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices)
