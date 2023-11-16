@@ -21,7 +21,7 @@ We also want to set up guidelines for deprecating features and announcing those 
     *   Addition of a required header
 *   Feature or Config Flags
     *   Removing a flag or switching the default in the config
-    *   Removing a callable method that is defined in the configs or updating it in a way that would break it's integration, such as adding or removing required arguments
+    *   Removing a callable method that is defined in the configs or updating it in a way that would break its integration, such as adding or removing required arguments
 *   Database migrations
     *   Migrations that take a lot of time and downtime or alternative methods of deployment needs to be accounted for or planned. 
     *  Destructive changes in data types, structure or nullable, i.e., reducing varchar amount, going from bigint to int, or changing the schema of a json blob, making a column not null when it was previously nullable.
