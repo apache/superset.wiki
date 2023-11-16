@@ -9,9 +9,7 @@ The principles of Semantic Versioning are outlined [in this document](https://se
 
 We also want to set up guidelines for deprecating features and announcing those deprecations in the changelog and release notes, and then fully removing the feature in a breaking change at some later date with a major version release. The goal is to have fewer breaking changes and to aim for changes to be backward compatible and then grouped together in a major release. 
 
-**What is a breaking change?**
-
-
+### What is a breaking change?
 
 *   CLI
     *   Removal of a command
