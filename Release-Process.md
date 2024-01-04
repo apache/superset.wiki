@@ -1,3 +1,10 @@
+- [How do we plan the releases](#how-do-we-plan-the-releases)
+- [Major releases](#major-releases)
+  - [Gather consensus around proposed changes](#gather-consensus-around-proposed-changes)
+  - [Implement the proposed changes using a breaking window](#implement-the-proposed-changes-using-a-breaking-window)
+  - [Generate the release](#generate-the-release)
+
+
 ## How do we plan the releases
 We use a combination of artifacts to plan Superset releases:
 - The [SIPs (Superset Improvement Proposals)](https://github.com/orgs/apache/projects/170) kanban board is where we keep planned major improvements for Superset. The tickets inside this board are labeled with the release version number indicating in which release the improvement will likely land.
