@@ -5,7 +5,7 @@
   - [Generate the release](#generate-the-release)
 - [Minor releases](#minor-releases)
 - [Patch releases](#patch-releases)
-- [Testing a Release Candidate (RC)](#testing-a-release-candidate(RC))
+- [Testing a Release Candidate (RC)](#testing-a-release-candidate-rc)
 - [Distribution platforms](#distribution-platforms)
 - [Schedule](#schedule)
 
