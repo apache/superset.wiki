@@ -3,7 +3,11 @@
   - [Gather consensus around proposed changes](#gather-consensus-around-proposed-changes)
   - [Implement the proposed changes using a breaking window](#implement-the-proposed-changes-using-a-breaking-window)
   - [Generate the release](#generate-the-release)
-
+- [Minor releases](#minor-releases)
+- [Patch releases](#patch-releases)
+- [Testing a Release Candidate (RC)](#testing-a-release-candidate(RC))
+- [Distribution platforms](#distribution-platforms)
+- [Schedule](#schedule)
 
 ## How do we plan the releases
 We use a combination of artifacts to plan Superset releases:
