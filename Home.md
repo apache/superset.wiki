@@ -6,6 +6,7 @@ Apache Superset is an open-source data exploration and visualization platform bu
 *   Superset's [contribution guidelines](https://superset.apache.org/docs/contributing/contribution-guidelines) and [code of conduct](https://github.com/apache/superset/blob/master/CODE_OF_CONDUCT.md) on Github.
 *   Our [mailing list archives](https://lists.apache.org/list.html?dev@superset.apache.org). To subscribe, send an email to `dev-subscribe@superset.apache.org`
 *   [Join our Slack](https://superset.apache.org/community)
+*   Subscribe to the [Community Calendar](https://calendar.google.com/calendar/u/0/r?cid=superset.committers@gmail.com) (or view it [here](https://superset.apache.org/community/))
 
 ## Mailing Lists
 To subscribe to Apache mailing lists, send an email to `list`-subscribe@superset.apache.org, e.g. dev-subscribe@superset.apache.org
