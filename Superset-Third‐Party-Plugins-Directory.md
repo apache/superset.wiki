@@ -3,14 +3,13 @@ The following is a list of known third-party Superset visualization plugins that
 
 | Package/Link | Screenshot | Description |
 |---|---|---|
-| [@superset-custom/plugin-chart-scatter-map](https://www.npmjs.com/package/@superset-custom/plugin-chart-scatter-map) | <img src="https://github.com/apache/superset/assets/812905/bd21f1a9-02be-453e-87ca-cca0061ae012" width="300"> | A chart that plots (and clusters) locations on a map using latitude/longitude |
-|   | <img src="https://github.com/apache/superset/assets/812905/e0c35e22-61dd-49ab-873e-09d96df43658" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/ada2010b-68b2-4019-85b7-20e3e7bfc6ef" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/8c7578b3-2642-4c4f-8b40-8ae4a1c2c51c" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/de8af3d0-82c2-428d-b5f9-912c8f0a7c9f" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/745b49a5-db16-46fa-a28b-eb7500b0963e" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/1d6f5f19-f362-4a0b-ac3d-9a5c5abc44d9" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/4b649dce-106e-422e-9654-fceffba4b133" width="300"> |   |
-|   | <img src="https://github.com/apache/superset/assets/812905/28a35c83-d713-4d8d-882b-825f03c2b133" width="300"> |   |
-
+| Scatter Map<br/>[@superset-custom/plugin-chart-scatter-map](https://www.npmjs.com/package/@superset-custom/plugin-chart-scatter-map) | <img src="https://github.com/apache/superset/assets/812905/bd21f1a9-02be-453e-87ca-cca0061ae012" width="300"> | A chart that plots (and clusters) locations on a map using latitude/longitude |
+| Column Chart<br/>[@superset-custom-test/plugin-chart-custom-echarts](https://www.npmjs.com/package/@superset-custom-test/plugin-chart-custom-echarts) | <img src="https://github.com/apache/superset/assets/812905/e0c35e22-61dd-49ab-873e-09d96df43658" width="300"> | A bar chart with scrubbers (range filters) for both the X and Y axes |
+| Sankey Multilabel<br/>[@superset-custom-test/plugin-chart-custom-echarts](https://www.npmjs.com/package/@superset-custom-test/plugin-chart-custom-echarts) | <img src="https://github.com/apache/superset/assets/812905/ada2010b-68b2-4019-85b7-20e3e7bfc6ef" width="300"> | An easy-to use sankey chart with dimension-based breakdowns |
+| Handsontable Plugin<br />[superset-handsontable-plugin](https://www.npmjs.com/package/superset-handsontable-plugin) | <img src="https://github.com/apache/superset/assets/812905/8c7578b3-2642-4c4f-8b40-8ae4a1c2c51c" width="300"> | A table plugin with in-situ colmn formatting using the [Handsontable](https://handsontable.com/) library |
+| Statistic<br />[@sspingme/superset-ui-plugin-statistic](https://www.npmjs.com/package/@sspingme/superset-ui-plugin-statistic) | <img src="https://github.com/apache/superset/assets/812905/de8af3d0-82c2-428d-b5f9-912c8f0a7c9f" width="300"> | A simple plugin that lets you display a simple metric and format all the corresponding bits of contextual information |
+| Several Dimension Multi Line Chart<br />[@stanislav.domb/several-dimension-multi-line-chart](https://www.npmjs.com/package/@stanislav.domb/several-dimension-multi-line-chart) | <img src="https://github.com/apache/superset/assets/812905/745b49a5-db16-46fa-a28b-eb7500b0963e" width="300"> | A chart to dynamically display line charts, based on your selected dimension(s), including pagination and scrolling. |
+| Waterfall Chart<br />[@superset-viz-plugins/plugin-chart-waterfall](https://www.npmjs.com/package/@superset-viz-plugins/plugin-chart-waterfall) | <img src="https://github.com/apache/superset/assets/812905/1d6f5f19-f362-4a0b-ac3d-9a5c5abc44d9" width="300"> | An alternative option to the new ECharts Waterfall, based on [Recharts](https://recharts.org/en-US/) |
+| Composed Chart<br />[@superset-viz-plugins/plugin-chart-composed](https://www.npmjs.com/package/@superset-viz-plugins/plugin-chart-composed) | <img src="https://github.com/apache/superset/assets/812905/4b649dce-106e-422e-9654-fceffba4b133" width="300"> | Select multiple metrics to plot on a time series and select the plot method (bar/line/scatter) for each. |
+| Bubble Chart<br />[@superset-viz-plugins/plugin-chart-bubble](https://www.npmjs.com/package/@superset-viz-plugins/plugin-chart-bubble) | <img src="https://github.com/apache/superset/assets/812905/28a35c83-d713-4d8d-882b-825f03c2b133" width="300"> | A buggle chart using "dimension" for color grouping, "entity" for displayed name, and “z-axis” for bubble sizing |
 
