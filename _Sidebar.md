@@ -5,7 +5,7 @@
   * [Community Resource Library](https://github.com/apache/superset/wiki/Community-Resource-Library)
   * [Committer Nomination Guidelines](https://github.com/apache/superset/wiki/Standards-for-evaluating-a-potential-Committer-to-the-Apache-Superset-project)
   * [PMC Nomination/Removal Guidelines](https://github.com/apache/superset/wiki/Guidelines-for-promoting-Superset-Committers-to-the-Superset-PMC)
-  * [Release Process](https://github.com/apache/superset/wiki/Release-Process)
+  * [Releases](https://github.com/apache/superset/wiki/Releases)
   * [Semantic Versioning](https://github.com/apache/superset/wiki/Semantic-Versioning)
 
 
