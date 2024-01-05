@@ -16,6 +16,7 @@ Note: this is a new page - additional topics and links would be appreciated!
 * [Customizing Chart Colors with Superset & Preset](https://preset.io/blog/customizing-chart-colors-with-superset-and-preset/)
 
 ## Creating custom data visualizations
+* *NEW*: [Superset Third Party Plugin Directory](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Plugins-Directory)
 * [Building Custom Viz Plugins in Superset (v2) - the blog](https://preset.io/blog/building-custom-viz-plugins-in-superset-v2/)
 * [Building Superset Plugins (v2) - the video](https://www.youtube.com/watch?v=LDHFY9xTzls)
 * [Superset Meetup: Developing and Deploying Custom Visualization Plugins in Superset
