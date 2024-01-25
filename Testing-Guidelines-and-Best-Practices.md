@@ -42,7 +42,9 @@ Prefer the [user-event](https://github.com/testing-library/user-event) library, 
 - Do not perform [side-effects](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#performing-side-effects-in-waitfor) inside `waitFor`. The callback can be called a non-deterministic number of times and frequency (it's called both on an interval as well as when there are DOM mutations). So this means that your side-effect could run multiple times.
 
 ### Example
-You can find an example of a test [here](https://github.com/apache/superset/blob/a0a00e6/superset-frontend/src/dashboard/components/PublishedStatus/PublishedStatus.test.tsx).
+You can find an example of a test [here](https://github.com/apache/superset/blob/master/superset-frontend/src/dashboard/components/PublishedStatus/PublishedStatus.test.tsx).
+
+superset-frontend/src/dashboard/components/PublishedStatus/PublishedStatus.test.tsx
 
 ## Cypress
 
