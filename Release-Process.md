@@ -103,6 +103,7 @@ Superset releases will follow a time-based schedule to provide predictability an
 >
 Major or Minor Version | Current Patch Version | State | First Release | EOL/Terminated
 -- | -- | -- | -- | --
+5.1 | TBD | Planned | Dec 15, 2024 | Jul 15, 2025
 5.0 | TBD | Planned | Sep 15, 2024 | Mar 15, 2025
 4.1 | TBD | Planned | Jun 15, 2024 | Dec 15, 2024
 4.0 | TBD | Planned | Mar 15, 2024 | Sep 15, 2024
