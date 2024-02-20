@@ -5,6 +5,7 @@ Apache Superset leverages a variety of third-party services and tools to enhance
 - [Documentation and Collaboration](#documentation-and-collaboration)
 - [Hosting and Infrastructure](#hosting-and-infrastructure)
 - [Communication](#communication)
+- [Security](#security)
 
 ## Development and Testing
 
@@ -41,6 +42,15 @@ Apache Superset leverages a variety of third-party services and tools to enhance
 ### Gmail (superset.committers@gmail.com)
 - **Usage**: This Gmail account is used for official communication among Apache Superset committers and with the broader community. It serves as a central point for project-related inquiries.
 - **Website**: [https://mail.google.com/](https://mail.google.com/)
+
+### Bitly
+- **Usage**: Bitly is used to create a short, memorable link that makes it easier for community members to join the Apache Superset Slack workspace.
+- **Website**: [https://bit.ly)
+
+## Security
+### 1Password
+- **Usage**: 1Password is used by the Apache Superset team to securely store and share sensitive information, such as passwords, secrets, and secure notes related to the project's infrastructure and third-party services.
+- **Website**: https://1password.com/
 
 ---
 
