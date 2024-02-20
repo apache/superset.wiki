@@ -45,7 +45,7 @@ Apache Superset leverages a variety of third-party services and tools to enhance
 
 ### Bitly
 - **Usage**: Bitly is used to create a short, memorable link that makes it easier for community members to join the Apache Superset Slack workspace.
-- **Website**: [https://bit.ly)
+- **Website**: https://bit.ly
 
 ## Security
 ### 1Password
