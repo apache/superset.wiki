@@ -19,5 +19,8 @@
   * [DAO Style Guidelines and Best Practices](https://github.com/apache/superset/wiki/DAO-Style-Guidelines-and-Best-Practices)
 * [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
 
+### Other
+* [Superset Third-Party Dependencies](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Dependencies)
+
 <!-- telemetry/analytics pixel -->
 <img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=de3e4875-187d-4ea1-8dfc-89e1db3eb0ad" />
