@@ -101,18 +101,18 @@ In addition to formalizing the distribution platforms that are officially suppor
 
 Superset releases will follow a time-based schedule to provide predictability and a regular cadence of updates. Keep in mind that we may delay or accelerate a release, or even alter its scope, due to special circumstances such as critical security fixes.
 >
-Major or Minor Version | Current Patch Version | State | First Release | EOL/Terminated
--- | -- | -- | -- | --
-5.1 | TBD | Planned | Dec 15, 2024 | Jul 15, 2025
-5.0 | TBD | Planned | Sep 15, 2024 | Mar 15, 2025
-4.1 | TBD | Planned | Jun 15, 2024 | Dec 15, 2024
-4.0 | TBD | Planned | Mar 15, 2024 | Sep 15, 2024
-3.1 | TBD | Planned | Dec 15, 2023 | Jul 15, 2024
-3.0 | 3.0.1 | Supported | Sep 18, 2023 | Mar 15, 2024
-2.1 | 2.1.1 | Supported | Aug 29, 2023 | Dec 15, 2023
-2.0 | 2.0.1 | EOL | Jul 14, 2022 | Apr 5, 2023
-1.5 | 1.5.3 | EOL | Apr 28, 2022 | Apr 5, 2023
-1.4 | 1.4.2 | EOL | Jan 19, 2022 | Apr 28, 2022
+Major or Minor Version | State | First Release | EOL/Terminated
+-- | -- | -- | --
+5.1 | Planned | Dec 15, 2024 | Jul 15, 2025
+5.0 | Planned | Sep 15, 2024 | Mar 15, 2025
+4.1 | Planned | Jun 15, 2024 | Dec 15, 2024
+4.0 | Planned | Mar 15, 2024 | Sep 15, 2024
+3.1 | Supported | Dec 15, 2023 | Jul 15, 2024
+3.0 | Supported | Sep 18, 2023 | Mar 15, 2024
+2.1 | EOL | Aug 29, 2023 | Dec 15, 2023
+2.0 | EOL | Jul 14, 2022 | Apr 5, 2023
+1.5 | EOL | Apr 28, 2022 | Apr 5, 2023
+1.4 | EOL | Jan 19, 2022 | Apr 28, 2022
 
 Apache Superset publishes the [security vulnerabilities (CVEs) associated with each of its releases](https://superset.apache.org/docs/security/cves).
 
