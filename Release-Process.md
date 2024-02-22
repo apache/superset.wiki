@@ -103,10 +103,10 @@ Superset releases will follow a time-based schedule to provide predictability an
 >
 Major or Minor Version | State | First Release | EOL/Terminated
 -- | -- | -- | --
-5.1 | Planned | Dec 15, 2024 | Jul 15, 2025
-5.0 | Planned | Sep 15, 2024 | Mar 15, 2025
-4.1 | Planned | Jun 15, 2024 | Dec 15, 2024
-4.0 | Planned | Mar 15, 2024 | Sep 15, 2024
+5.1 | Planned | _Dec 15, 2024_ | Jul 15, 2025
+5.0 | Planned | _Sep 15, 2024_ | Mar 15, 2025
+4.1 | Planned | _Jun 15, 2024_ | Dec 15, 2024
+4.0 | Planned | _Mar 15, 2024_ | Sep 15, 2024
 3.1 | Supported | Dec 15, 2023 | Jul 15, 2024
 3.0 | Supported | Sep 18, 2023 | Mar 15, 2024
 2.1 | EOL | Aug 29, 2023 | Dec 15, 2023
