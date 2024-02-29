@@ -1,5 +1,11 @@
 The following is a list of known third-party Superset visualization plugins that you might find interesting. The Superset community does not maintain these plugins, nor provide any warranties or guarantees about their security or stability. That said, we encourage people to not just maintain Superset's built-in plugins but to create their own! If you find one (or build one) that you'd like to have added to this registry, please just fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSf32we6nVN4C0FyCwPQXqK4w2_VfrlTYw5DcLzUzzEdDZJl5w/viewform?usp=sf_link), or ping any Superset committer on [Slack](http://bit.ly/join-superset-slack). 
 
+Looking to build a new plugin to contribute? Here are some handy resources:
+* Building Custom Viz Plugins in Superset — [Blog](https://preset.io/blog/building-custom-viz-plugins-in-superset-v2/) • [Video](https://www.youtube.com/watch?v=LDHFY9xTzls)
+* Enhancing Custom Visualizations series: 
+  * Part 1 (Overview, Metadata) - [Blog](https://preset.io/blog/enhancing-superset-visualization-plugins-part-1/) • [Video](https://www.youtube.com/watch?v=4iT5lyxilIg)
+  * Part 2 (Building better control panels) — [Video](https://www.youtube.com/watch?v=e-0j5ozWNAE)
+  * Developing and Deploying Custom Visualizations in Superset — [Video](https://www.youtube.com/watch?v=HNkPQtfzXK0)
 
 | Package/Link | Screenshot | Description |
 |---|---|---|
