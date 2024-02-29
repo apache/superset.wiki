@@ -7,7 +7,7 @@
   * [PMC Nomination/Removal Guidelines](https://github.com/apache/superset/wiki/Guidelines-for-promoting-Superset-Committers-to-the-Superset-PMC)
   * [Release Process](https://github.com/apache/superset/wiki/Release-Process)
   * [Semantic Versioning](https://github.com/apache/superset/wiki/Semantic-Versioning)
-
+  * [Third Party Plugins Directory](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Plugins-Directory)
 
 ### Contribution Guidelines
 * [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
