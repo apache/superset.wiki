@@ -9,13 +9,14 @@ Apache Superset is an open-source data exploration and visualization platform bu
 *   Subscribe to the [Community Calendar](https://calendar.google.com/calendar/u/0/r?cid=superset.committers@gmail.com) (or view it [here](https://superset.apache.org/community/))
 
 ## Mailing Lists
-To subscribe to Apache mailing lists, send an email to `list`-subscribe@superset.apache.org, e.g. dev-subscribe@superset.apache.org
-### Lists
-* commits@superset.apache.org
-* dev@superset.apache.org
-* notifications@superset.apache.org
-* private@superset.apache.org
-* user@superset.apache.org
+To subscribe to any of the below Superset listservs, send an email to `list`-subscribe@superset.apache.org. For example, to subscribe to the Superset developer email listserv, send an email to [dev-subscribe@superset.apache.org](mailto:dev-subscribe@superset.apache.org). They may send you a validation email upon doing so. Similarly, you can unsubscribe from any of these lists by emailing `list`-unsubscribe@superset.apache.org.
+
+### Superset Lists
+* commits@superset.apache.org - ([subscribe](mailto:commits-subscribe@superset.apache.org))
+* dev@superset.apache.org - ([subscribe](mailto:dev-subscribe@superset.apache.org))
+* notifications@superset.apache.org - ([subscribe](mailto:notifications-subscribe@superset.apache.org))
+* private@superset.apache.org _(only available to Superset PMC members)_  - ([subscribe](mailto:private-subscribe@superset.apache.org))
+* user@superset.apache.org - ([subscribe](mailto:user-subscribe@superset.apache.org))
 
 ## Committer and PMC Members
 Full rosters are available [here](https://projects.apache.org/committee.html?superset)
