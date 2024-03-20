@@ -17,10 +17,13 @@ To subscribe to any of the below Superset listservs, send an email to `list`-sub
 * notifications@superset.apache.org - ([subscribe](mailto:notifications-subscribe@superset.apache.org))
 * private@superset.apache.org _(only available to Superset PMC members)_  - ([subscribe](mailto:private-subscribe@superset.apache.org))
 * user@superset.apache.org - ([subscribe](mailto:user-subscribe@superset.apache.org))
-
+* security@superset.apache.org - _(only available to Superset PMC members and members of the security team)_ 
 ## Committer and PMC Members
 Full rosters are available [here](https://projects.apache.org/committee.html?superset)
 
 ## Releases
 * Latest completed/voted releases may be found [here](https://dist.apache.org/repos/dist/release/superset/)
 * Release candidates and older releases may be found [here](https://github.com/apache/superset/releases)
+
+## Security
+* Information about reporting and handling of security vulnerabilities may be found [here](https://github.com/apache/superset/security/policy)
