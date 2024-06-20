@@ -1,4 +1,4 @@
-To manually run a Cypress end-to-end (e2e) test run on Apache Superset and do so in a way that records to the Cypress Dashboard, you can navigate to that test [here](https://github.com/apache/superset/actions/workflows/superset-e2e.yml), and run it via this menu:
+To manually run a Cypress end-to-end (e2e) test run on Apache Superset and do so in a way that records to the Cypress Dashboard, you can navigate to that test [here](https://github.com/apache/superset/actions/workflows/superset-e2e.yml), and run it via the menu seen below. Note that you MUST enter a branch and/or PR... it will fail if both fields are left blank:
 
 ![image](https://github.com/apache/superset/assets/812905/b6ba71b3-9e4a-4fd4-84b4-c0382699625d)
 
