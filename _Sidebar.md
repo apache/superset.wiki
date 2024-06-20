@@ -20,7 +20,7 @@
 * [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
 
 ### Contributor/PMC Resources
-* 
+* [GitHub Actions Info](https://github.com/apache/superset/wiki/GitHub-Actions-Tips-&-Tricks)
 
 ### Other
 * [Superset Third-Party Dependencies](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Dependencies)
