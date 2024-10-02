@@ -50,7 +50,7 @@ After the window is closed, Superset's codebase is reverted to normal [Semver](h
 The next phase is to generate a release with the breaking changes. At this point, we implement a series of practices to accelerate the release process:
 - We add messages to the #release-announcements and #community-announcements Slack channels stating that we're in a stabilization phase and asking help from the community to keep the focus on fixes and testing.
 - During our daily PR review meeting, we mark feature or refactor-related PRs with the review-after-release label to preserve the focus on the release. This will not restrict people from reviewing and merging a PR but just indicate that the community will not be able to prioritize the review.
-- We engage with the community through discussions ([example](https://github.com/apache/superset/discussions/24581)) for each release candidate to ensure the release is as stable as possible.
+- For each release candidate, we'll use a project board ([example(https://github.com/orgs/apache/projects/418/views/1)) to engage with the community on opened issues to ensure the release is as stable as possible.
 
 To successfully validate the release, we follow [Apache's voting process](https://www.apache.org/foundation/voting.html).
 
@@ -69,9 +69,9 @@ When a fix is merged to master, if it applies to the supported versions, we cher
 
 Testing a release candidate is a crucial phase to ensure the stability, functionality, and quality of the upcoming release. The primary goal is to identify and rectify any bugs, issues, or discrepancies that might affect the user experience or disrupt the intended functionality. By testing the release candidate, we can gain confidence in its reliability and make informed decisions on whether it is ready for deployment or requires further refinement.
 
-When creating a major or minor release candidate, we always create an associated GitHub discussion ([example](https://github.com/apache/superset/discussions/24581)) where the community can give feedback about the release. Patch releases don't have an associated GitHub discussion due to their simpler process and the fact that they don't contain new features or breaking changes.
+When creating a major or minor release candidate, we always create an associated GitHub project ([example](https://github.com/orgs/apache/projects/418/views/1)) where the community can give feedback about the release. Patch releases don't have an associated GitHub project due to their simpler process and the fact that they don't contain new features or breaking changes.
 >
-The best practice to report an issue with the release candidate is to open a new GitHub issue and add the issue URL to the discussion thread. It's not a good practice to describe your problem in the release candidate discussion thread as it can grow exponentially.
+The best practice to report an issue with the release candidate is to open a new GitHub issue and add the issue URL to the project board. It's not a good practice to describe your problem in the release candidate project board as the issue can get lost.
 
 When reporting an issue, it is important to follow good practices to ensure clear and effective communication. Here are some best practices for reporting an issue:
 - Provide a clear and concise description: Clearly describe the issue you are facing, including any error messages or unexpected behaviors you are encountering. Be specific and provide relevant details such as steps to reproduce the issue, and expected and actual results.
