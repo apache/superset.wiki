@@ -12,7 +12,7 @@
 ## How do we plan the releases
 We use a combination of artifacts to plan Superset releases:
 - The [SIPs (Superset Improvement Proposals)](https://github.com/orgs/apache/projects/170) kanban board is where we keep planned major improvements for Superset. The tickets inside this board are labeled with the release version number indicating in which release the improvement will likely land.
-- Each major release has its planning kanban board ([3.0](https://github.com/orgs/apache/projects/201), [4.0](https://github.com/orgs/apache/projects/292)) where we commit to release items from the SIP board. Major releases have their board because they follow a specific process to gather consensus given the breaking change nature of the proposals.
+- Each major release has its planning Kanban board ([example](https://github.com/orgs/apache/projects/292)) where we commit to release items from the SIP board. Major releases have their board because they follow a specific process to gather consensus given the breaking change nature of the proposals.
 - We keep a schedule that contains information about all the releases such as their planned dates, support information, and links to their boards.
 
 The combination of the above artifacts gives us our roadmap by clearly defining the planned epics, when they will be delivered, and in which version.
@@ -27,7 +27,7 @@ To create a major release of Superset we follow a three-step process:
 ### Gather consensus around proposed changes
 
 To determine the proposed changes' eligibility, we follow a simple process:
-- We create a new GitHub project kanban board under the Apache organization for the next major release ([3.0 example](https://github.com/orgs/apache/projects/201)).
+- We create a new GitHub project Kanban board under the Apache organization for the next major release ([example](https://github.com/orgs/apache/projects/201)).
 - Committers and PMC members place proposed changes on the board, ready to be proposed for consensus.
 - An email with a batch of these proposed changes (numbered for convenience of reference) is sent for lazy consensus to the [dev@superset.apache.org](https://lists.apache.org/list.html?dev@superset.apache.org) (dev@) list.
 - The dev@ list has three days to object to any of these proposed changes individually (i.e. the batch, or “wave” of them is not struck down in its entirety).
@@ -50,7 +50,7 @@ After the window is closed, Superset's codebase is reverted to normal [Semver](h
 The next phase is to generate a release with the breaking changes. At this point, we implement a series of practices to accelerate the release process:
 - We add messages to the #release-announcements and #community-announcements Slack channels stating that we're in a stabilization phase and asking help from the community to keep the focus on fixes and testing.
 - During our daily PR review meeting, we mark feature or refactor-related PRs with the review-after-release label to preserve the focus on the release. This will not restrict people from reviewing and merging a PR but just indicate that the community will not be able to prioritize the review.
-- For each release candidate, we'll use a project board ([example(https://github.com/orgs/apache/projects/418/views/1)) to engage with the community on opened issues to ensure the release is as stable as possible.
+- For each release candidate, we'll use a project board ([example](https://github.com/orgs/apache/projects/418/views/1)) to engage with the community on opened issues to ensure the release is as stable as possible.
 
 To successfully validate the release, we follow [Apache's voting process](https://www.apache.org/foundation/voting.html).
 
