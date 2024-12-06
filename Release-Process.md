@@ -103,14 +103,14 @@ Superset major releases will follow a time-based schedule to provide predictabil
 
 Version | State | First Release | EOL/Terminated
 -- | -- | -- | --
-9 | Planned | _Nov 15, 2026_ | Nov 15, 2027
-8 | Planned | _May 15, 2026_ | May 15, 2027
-7 | Planned | _Nov 15, 2025_ | Nov 15, 2026
-6 | Planned | _May 15, 2025_ | May 15, 2026
-5 | Planned | _Nov 15, 2024_ | Nov 15, 2025
-4 | Supported | _Apr 08, 2024_ | May 15, 2025
-3 | Supported | Sep 18, 2023 | Nov 15, 2024
-2 | EOL | Jul 14, 2022 | Apr 05, 2023
+9 | Planned | _Q1, 2027_ | Q1, 2028
+8 | Planned | _Q3, 2026_ | Q3, 2027
+7 | Planned | _Q1, 2026_ | Q1, 2027
+6 | Planned | _Q3, 2025_ | Q3, 2026
+5 | Planned | _Q1, 2025_ | Q1, 2026
+4 | Supported | Q2, 2024 | Q3, 2025
+3 | Supported | Q3, 2023 | Q1, 2025
+2 | EOL | Q2, 2022 | Q2, 2023
  
 Due to resource constraints, we only support two versions at a time, more specifically, the latest minor of the last two majors. This means that when a major is released, we stop creating patches for the oldest supported major version. For example, if we are supporting 2.x and 3.x when 4.x arrives, we'll drop support for 2.x and only provide patches for 3.x and 4.x. When 5.x arrives, we'll drop support for 3.x and so on. Another example is when 3.1 is released, we'll drop support for 3.0 because 3.1 is the latest minor.
 
