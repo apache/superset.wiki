@@ -9,10 +9,12 @@ flowchart TD
   ST[SupersetTheme] --> ANT[AntD Theme];
   ST --> AG[AG Grid Theme];
   ST --> EC[ECharts Theme];
+  ST --> E[Emotion Overrides (minimize!)];
   ST --> OT[...Others];
   ANT --> TP[ThemingProvider];
   AG --> TP;
   EC --> TP;
+  E --> TP;
   OT --> TP;
  ```
 
@@ -70,3 +72,11 @@ We can also build an ECharts theme doing the same:
         "titleColor": SupersetTheme.typography.whatever, // TBD
         "textColorShow": false, // proprietary to Echarts
 ```
+
+If some library/theme has some semantics we like, we can "promote" that idea back up to SupersetTheme, where we maintain it and consider it contractual (e.g. removing it is a "breaking change"). This could be more and more AntD semantics, ideas from other libraries, or our own concepts like drop shadows / animations / z-index registries.
+
+```mermaid
+flowchart TD
+  ST[SupersetTheme] -- Cascade "root" traits downward to themes --> Theme[Any Library/Package Theme];
+  Theme -- "Promote" recyclable bits up to Superset theme when they can be used by others --> ST;
+ ```
