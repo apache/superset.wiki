@@ -9,7 +9,7 @@ flowchart TD
   ST[SupersetTheme] --> ANT[AntD Theme];
   ST --> AG[AG Grid Theme];
   ST --> EC[ECharts Theme];
-  ST --> E[Emotion Overrides (minimize!)];
+  ST --> E[Emotion Overrides];
   ST --> OT[...Others];
   ANT --> TP[ThemingProvider];
   AG --> TP;
@@ -77,6 +77,6 @@ If some library/theme has some semantics we like, we can "promote" that idea bac
 
 ```mermaid
 flowchart TD
-  ST[SupersetTheme] -- Cascade "root" traits downward to themes --> Theme[Any Library/Package Theme];
-  Theme -- "Promote" recyclable bits up to Superset theme when they can be used by others --> ST;
+  ST[SupersetTheme] -- Cascade fundamental traits downward to themes --> Theme[Any Library/Package Theme];
+  Theme -- Promote recyclable bits up to Superset theme when they can be used by others --> ST;
  ```
