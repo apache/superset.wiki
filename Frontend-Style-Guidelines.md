@@ -16,7 +16,7 @@ This is a list of statements that describe how we do frontend development in Sup
   - We do not debate code formatting style in PRs, instead relying on automated tooling to enforce it.
   - If there’s not a linting rule, we don’t have a rule!
 - We use [React Storybook](https://storybook.js.org/) and [Applitools](https://applitools.com/) to help preview/test and stabilize our components
-  - Note: a public instance Storybook reflecting the `master` branch is available [here](superset-storybook.netlify.app).
+  - Note: a public instance Storybook reflecting the `master` branch is available [here](https://superset-storybook.netlify.app).
 
 ## References
 #### [[SIP-36] Proposal for standardizing use of TypeScript](https://github.com/apache/superset/issues/9101)
