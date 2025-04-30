@@ -71,7 +71,7 @@ Testing a release candidate is a crucial phase to ensure the stability, function
 
 When creating a major or minor release candidate, we always create an associated GitHub project ([example](https://github.com/orgs/apache/projects/418/views/1)) where the community can give feedback about the release. Patch releases don't have an associated GitHub project due to their simpler process and the fact that they don't contain new features or breaking changes.
 >
-The best practice to report an issue with the release candidate is to open a new GitHub issue and add the issue URL to the project board. It's not a good practice to describe your problem in Slack threads as the issue can get lost.
+The best practice to report an issue with the release candidate is to open a new GitHub issue and add the issue URL to the project board. It's not a good practice to describe your problem in Slack threads as the issue can get lost and we may end up with context from different issues in the same thread.
 
 When reporting an issue, it is important to follow good practices to ensure clear and effective communication. Here are some best practices for reporting an issue:
 - Provide a clear and concise description: Clearly describe the issue you are facing, including any error messages or unexpected behaviors you are encountering. Be specific and provide relevant details such as steps to reproduce the issue, and expected and actual results.
