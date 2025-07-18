@@ -107,9 +107,9 @@ Version | State | First Release | EOL/Terminated
 8 | Planned | H2, 2026 | H2, 2027
 7 | Planned | H1, 2026 | H1, 2027
 6 | Planned | H2, 2025 | H2, 2026
-5 | Planned | H1, 2025 | H1, 2026
+5 | Supported | H1, 2025 | H1, 2026
 4 | Supported | H1, 2024 | H2, 2025
-3 | Supported | H2, 2023 | H2, 2025
+3 | EOL | H2, 2023 | H2, 2025
 2 | EOL | H1, 2022 | H1, 2023
  
 Due to resource constraints, we only support two versions at a time, more specifically, the latest minor of the last two majors. This means that when a major is released, we stop creating patches for the oldest supported major version. For example, if we are supporting 2.x and 3.x when 4.x arrives, we'll drop support for 2.x and only provide patches for 3.x and 4.x. When 5.x arrives, we'll drop support for 3.x and so on. Another example is when 3.1 is released, we'll drop support for 3.0 because 3.1 is the latest minor.
