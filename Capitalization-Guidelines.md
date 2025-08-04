@@ -35,4 +35,24 @@ Often a product page will have the same title as the objects it contains. In thi
 
 
 ### **Exceptions to sentence case:
-- Input labels, buttons and tabs are all caps
+1. Acronyms and abbreviations.
+Examples: URL, CSV, XML, CSS, SQL, SSH, URI, NaN, CRON, CC, BCC
+
+2. Proper nouns and brand names.
+Examples: Apache, Superset, AntD JavaScript, GeoJSON, Slack, Google Sheets, SQLAlchemy
+
+3. Technical terms derived from proper nouns.
+Examples: Jinja, Gaussian, European (as in European time zone) 
+
+4. UI terms and button names. Capitalize button labels and UI elements as they appear in the product UI.
+Examples: SQL Lab, Shift (as in the keyboard button)
+
+5. Named queries or specific labeled items.
+Examples: Query A, Query B
+
+6. Database names. Always capitalize names of database engines and connectors.
+Examples: Presto, Trino, Drill, Hive, Google Sheets
+
+7. Section headers.
+Capitalize named sections of the UI when they are used as proper labels.
+Example: Advanced analytics
