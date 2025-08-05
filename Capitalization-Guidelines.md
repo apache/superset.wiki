@@ -44,7 +44,7 @@ Examples: Apache, Superset, AntD JavaScript, GeoJSON, Slack, Google Sheets, SQLA
 3. Technical terms derived from proper nouns.
 Examples: Jinja, Gaussian, European (as in European time zone) 
 
-4. Button names. Capitalize button labels and UI elements as they appear in the product UI.
+4. Key names. Capitalize button labels and UI elements as they appear in the product UI.
 Examples: Shift (as in the keyboard button), Enter key
 
 5. Named queries or specific labeled items.
