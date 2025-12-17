@@ -10,13 +10,6 @@
   * [Third Party Plugins Directory](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Plugins-Directory)
 
 ### Contribution Guidelines
-* [Design Guidelines](https://github.com/apache/superset/wiki/Design-Guidelines)
-* [Frontend Style Guidelines](https://github.com/apache/superset/wiki/Frontend-Style-Guidelines)
-  * [Component Style Guidelines and Best Practices](https://github.com/apache/superset/wiki/Component-Style-Guidelines-and-Best-Practices)
-  * [Emotion Styling Guidelines and Best Practices](https://github.com/apache/superset/wiki/Emotion-Styling-Guidelines-and-Best-Practices)
-  * [Testing Guidelines and Best Practices](https://github.com/apache/superset/wiki/Testing-Guidelines-and-Best-Practices)
-* [Backend Style Guidelines](https://github.com/apache/superset/wiki/Backend-Style-Guidelines)
-  * [DAO Style Guidelines and Best Practices](https://github.com/apache/superset/wiki/DAO-Style-Guidelines-and-Best-Practices)
 * [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
 
 ### Contributor/PMC Resources
