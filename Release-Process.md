@@ -103,12 +103,12 @@ Superset major releases will follow a time-based schedule to provide predictabil
 
 Version | State | First Release | EOL/Terminated
 -- | -- | -- | --
-9 | Planned | H1, 2027 | H1, 2028
-8 | Planned | H2, 2026 | H2, 2027
-7 | Planned | H1, 2026 | H1, 2027
-6 | Planned | H2, 2025 | H2, 2026
-5 | Supported | H1, 2025 | H1, 2026
-4 | Supported | H1, 2024 | H2, 2025
+9 | Planned | H1, 2027 | H2, 2028
+8 | Planned | H2, 2026 | H1, 2028
+7 | Planned | H1, 2026 | H2, 2027
+6 | Supported| December 4th 2025 | H1, 2027
+5 | Supported | June 23rd 2025 | H2, 2026
+4 | EOL | H1, 2024 | December 4th 2025
 3 | EOL | H2, 2023 | H2, 2025
 2 | EOL | H1, 2022 | H1, 2023
  
