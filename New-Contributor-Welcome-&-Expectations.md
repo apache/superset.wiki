@@ -6,7 +6,9 @@ In the age of AI, code and tokens are cheap. People time is valuable. A PR from 
 
 Reviewer time is the Superset project's most precious resource. By reviewing, we are investing in you, your setup, and your skills, hoping to build a relationship and maybe even cultivate a new Committer.
 
-It does not make sense for us to engage with one-off contributions that are 100% AI. We have AI tools too and could just solve the issue ourselves that way! To that end, before submitting a PR, make sure:
+It does not make sense for us to engage with one-off contributions that are 100% AI. We have AI tools too and could just solve the issue ourselves that way! If you are not willing to set up a development environment and test your changes locally, please do not send a PR.
+
+To that end, before submitting a PR, make sure:
 
 * If the issue is labeled `good-first-issue`, you have requested to work on it and been assigned
 * You have checked for existing open PRs that do the same thing
