@@ -14,6 +14,7 @@
 
 ### Contributor/PMC Resources
 * [GitHub Actions Info](https://github.com/apache/superset/wiki/GitHub-Actions-Tips-&-Tricks)
+* [First-Time Contributor Welcome & Expectations](New-Contributor-Welcome-&-Expectations)
 
 ### Other
 * [Superset Third-Party Dependencies](https://github.com/apache/superset/wiki/Superset-Third%E2%80%90Party-Dependencies)
