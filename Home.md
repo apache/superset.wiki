@@ -21,6 +21,9 @@ To subscribe to any of the below Superset listservs, send an email to `list`-sub
 ## Committer and PMC Members
 Full rosters are available [here](https://projects.apache.org/committee.html?superset)
 
+## Repository Automation
+* Some labels are applied automatically from settings kept on this wiki. Start at [Labeling Automation](https://github.com/apache/superset/wiki/Labeling-Automation).
+
 ## Releases
 * Latest completed/voted releases may be found [here](https://dist.apache.org/repos/dist/release/superset/)
 * Release candidates and older releases may be found [here](https://github.com/apache/superset/releases)
