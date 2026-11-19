@@ -7,21 +7,22 @@ Edits here take effect within a few minutes, with no pull request needed. The pa
 ## How to edit this page
 
 * Each `## heading` below the line is a label name. It must start with `hold:audit-`; CI ignores any other heading.
-* A list item wrapped in backticks is a path pattern, relative to the repository root. `**` matches any number of folders, `*` matches within one folder.
-* A list item starting with `@` is an auditor: someone who knows the area and can be asked to do the check. CI does not read these; they are here for people.
-* Everything else is ignored by CI, so the notes on what to check can be as long as they need to be.
+* A list item is a path pattern, relative to the repository root. `**` matches any number of folders, `*` matches within one folder. Wrap patterns in backticks so the wiki does not turn the asterisks into bold text.
+* The list under `Reviewers:` names the people who know the area. CI requests a review from each of them when a PR gets the label, once the PR is out of draft. It skips the PR's author and anyone already asked or already reviewing. Only people with access to the repository can be asked; CI skips anyone else with a warning.
+* Everything else is ignored by CI, so the notes on what to check can be as long as they need to be. This page is also what `AGENTS.md` in the repository points to for the meaning of each label, so keep those notes complete.
+* Every edit is checked by CI. If the page stops reading cleanly, the check fails and GitHub emails you what to fix. A broken page here blocks merging for every PR until it is fixed, because CI refuses to guess at hold rules.
 * Removing a path, or a whole section, lifts that hold from open PRs the next time they are pushed to. Treat those edits with the same care as approving the PRs themselves.
 
 ---
 
 ## hold:audit-gha
 
-GitHub Actions supply-chain risk. Check that no workflow gains broader `permissions:` than it needs, third-party actions are pinned to a full commit SHA, no untrusted PR input (title, body, branch name, fork code) reaches a `run:` step or a template expression, and `pull_request_target` / `workflow_run` jobs never run fork code with a writable token.
+GitHub Actions supply-chain risk. Check that no workflow gains broader `permissions:` than it needs, third-party actions are pinned to a full commit SHA, no untrusted PR input (title, body, branch name, fork code) reaches a `run:` step or a template expression, `pull_request_target` / `workflow_run` jobs never run fork code with a writable token, and `zizmor` passes or any ignore is justified inline.
 
 Paths:
 - `.github/**`
 
-Auditors:
+Reviewers:
 - @villebro
 - @geido
 - @eschutho
@@ -44,7 +45,7 @@ These scripts run directly in CI with the job's full permissions, so a change he
 Paths:
 - `scripts/**`
 
-Auditors:
+Reviewers:
 - @villebro
 - @geido
 - @eschutho
@@ -67,7 +68,7 @@ ASF Infra reads this file to set the repository's branch protection and notifica
 Paths:
 - `.asf.yaml`
 
-Auditors:
+Reviewers:
 - @villebro
 - @geido
 - @eschutho
@@ -85,14 +86,14 @@ Auditors:
 
 ## hold:audit-maps
 
-The GeoJSON files are generated output, so a hand edit is overwritten the next time the maps are regenerated. Check that edits went through the generator. For changes to boundaries, names or disputed territories, confirm there is a cited source: these are politically sensitive.
+The GeoJSON files are generated output, so a hand edit is overwritten the next time the maps are regenerated. Check that edits went through the generator (the scripts in `superset-frontend/plugins/plugin-chart-country-map/scripts/`). For changes to boundaries, names or disputed territories, confirm there is a cited source: these are politically sensitive.
 
 Paths:
 - `**/*.geojson`
 - `**/*.ipynb`
 - `superset-frontend/plugins/plugin-chart-country-map/**`
 
-Auditors:
+Reviewers:
 - @villebro
 - @rusackas
 - @sadpandajoe
@@ -107,7 +108,7 @@ Paths:
 - `superset/extensions/**`
 - `superset-frontend/src/extensions/**`
 
-Auditors:
+Reviewers:
 - @michael-s-molina
 - @villebro
 - @rusackas
@@ -122,7 +123,7 @@ Superset's shipped default configuration. Anything a deployment does not overrid
 Paths:
 - `superset/config.py`
 
-Auditors:
+Reviewers:
 - @michael-s-molina
 - @villebro
 - @rusackas

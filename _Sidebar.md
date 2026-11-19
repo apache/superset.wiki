@@ -17,6 +17,7 @@
 * [Labeling Automation](https://github.com/apache/superset/wiki/Labeling-Automation)
   * [Label Rosters](https://github.com/apache/superset/wiki/Label-Rosters)
   * [Audit Hold Paths](https://github.com/apache/superset/wiki/Audit-Hold-Paths)
+  * [Path Labels](https://github.com/apache/superset/wiki/Path-Labels)
 * [First-Time Contributor Welcome & Expectations](New-Contributor-Welcome-&-Expectations)
 
 ### Other
