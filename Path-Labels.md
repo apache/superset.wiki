@@ -8,7 +8,8 @@ Edits here take effect within a few minutes, with no pull request needed. The pa
 * Each list item under a heading is a path pattern, relative to the repository root. `**` matches any number of folders, `*` matches within one folder, and `{a,b}` matches either `a` or `b`. Wrap patterns in backticks so the wiki does not turn the asterisks into bold text.
 * A section can also have a `Reviewers:` line followed by a list of `@handles`. CI requests a review from each of them when a PR gets the label, once the PR is out of draft. Keep a `Paths:` line above the patterns in that case so the two lists stay apart. No section here names reviewers yet.
 * Everything else is ignored by CI, so a note on what the label means is welcome.
-* This page can assign `risk:*`, `dependencies:*` and `i18n:*` labels, plus the other labels already listed here. Adding a section in one of those families (a new language, say) needs nothing else. A label outside them needs a one-line pull request to the allowlist in [wiki-labels.js](https://github.com/apache/superset/blob/master/.github/scripts/wiki-labels.js). This stops a wiki edit from applying labels that trigger other automation, such as `hold` labels.
+* This page can use any label name, with three exceptions: a name containing `hold` (those block merging, and belong on [Audit Hold Paths](https://github.com/apache/superset/wiki/Audit-Hold-Paths)), the showtime labels (the ones starting with the circus tent emoji), and a label another page assigns. CI ignores a section named for one of those.
+* CI owns every label listed here: on each push it removes the label from a PR whose files no longer match. So do not list a label that people also apply by hand, or CI will take it off again.
 * A label that does not exist in the repository yet is created the first time it is applied. It starts plain grey with no description; set those on the [labels page](https://github.com/apache/superset/labels).
 * Every edit is checked by CI. If the page stops reading cleanly, the check fails and GitHub emails you what to fix.
 
@@ -40,8 +41,11 @@ A chart's `controlPanel` defines the form data keys saved with every chart that 
 
 ## dependencies:python
 
-Python requirements files.
+Python requirements files, `pyproject.toml` files and the `uv` lock file.
 
+- `pyproject.toml`
+- `superset-core/pyproject.toml`
+- `superset-extensions-cli/pyproject.toml`
 - `requirements/**`
 - `superset/translations/requirements.txt`
 - `RELEASING/requirements.txt`
@@ -224,3 +228,11 @@ GitHub Actions workflows and local actions.
 
 - `.github/actions/**`
 - `.github/workflows/**`
+
+## docker
+
+Docker images and Compose files.
+
+- `docker/**`
+- `**/Dockerfile*`
+- `docker-compose*.yml`
