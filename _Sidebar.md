@@ -11,6 +11,7 @@
 
 ### Contribution Guidelines
 * [Understanding Labels](https://github.com/apache/superset/wiki/Understanding-and-Using-Labels)
+* [Ratified SIPs (architectural decisions)](https://github.com/apache/superset/wiki/Superset-Improvement-Proposals-(SIPs))
 
 ### Contributor/PMC Resources
 * [GitHub Actions Info](https://github.com/apache/superset/wiki/GitHub-Actions-Tips-&-Tricks)
