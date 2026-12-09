@@ -1,15 +1,19 @@
-The principles of Semantic Versioning are outlined [in this document](https://semver.org/) by Tom Preston-Werner co-founder of GitHub. The proposal is to follow these guidelines with regard to public releases of Superset. The definitions for what is a major/minor and patch release are described in the document, but in this document, we should clearly define what a breaking change on Superset  is and then how to communicate it. 
+Apache Superset follows [Semantic Versioning](https://semver.org/), with a narrowly scoped exception for security fixes where backward compatibility cannot reasonably be preserved. Such fixes may be introduced in patch releases of supported release branches, provided that the incompatibility is necessary to remediate the vulnerability and is prominently documented alongside any required migration steps.
 
-We also want to set up guidelines for deprecating features and announcing those deprecations in the changelog and release notes, and then fully removing the feature in a breaking change at some later date with a major version release. The goal is to have fewer breaking changes and to aim for changes to be backward compatible and then grouped together in a major release. 
+This document defines what constitutes a breaking change in Superset, how to communicate such changes, and how to manage the deprecation and eventual removal of functionality.
+
+The goal is to minimize breaking changes, maintain backward compatibility wherever possible, and group planned breaking changes together in major releases. Requirements to defer breaking changes until a major release are subject to the security exception described in this document.
+
+Major version increments communicate planned compatibility boundaries and do not necessarily signify major feature milestones. Feature announcements and flagship release communications are independent of semantic version numbering. Feature announcements and flagship release communications are independent of semantic version numbering.
 
 ### What is a breaking change?
 
 *   CLI
     *   Removal of a command
-    *   Addition of required argument flag
+    *   Addition of a required argument flag
     *   Removal of an argument flag in a way that removes functionality and could break any integrations
 *   API
-    *   Removing/changing the url of a route
+    *   Removing/changing the URL of a route
     *   Adding/renaming required parameters 
     *   Addition of a required header
 *   Feature or Config Flags
@@ -19,7 +23,7 @@ We also want to set up guidelines for deprecating features and announcing those 
     *   Migrations that take a lot of time and downtime or alternative methods of deployment needs to be accounted for or planned. 
     *  Destructive changes in data types, structure or nullable, i.e., reducing varchar amount, going from bigint to int, or changing the schema of a json blob, making a column not null when it was previously nullable.
 *   UI 
-    * Changes that removes an existing functionality, such as a chart type or ability to select favorites. Inconsequential visual changes or small functional changes such as removing a tooltip or the removing the ability to color a label aren't considered breaking changes.
+    * Changes that remove existing functionality, such as a chart type or ability to select favorites. Inconsequential visual changes or small functional changes such as removing a tooltip or the removing the ability to color a label aren't considered breaking changes.
     * Changes that break an existing workflow without providing a clear alternative or require user intervention for the alternative to be applied.
 * Superset UI
     * Any updates to the `ChartPlugin` class and its constructor arguments that break an existing visual plugin
@@ -34,6 +38,8 @@ We also want to set up guidelines for deprecating features and announcing those 
     *   Any changes that would remove functionality for a particular database that is currently supported. 
 
 ### Best practices to make changes backward compatible
+
+The following guidelines apply whenever backward compatibility can reasonably be maintained. In the case of security fixes, compatibility mechanisms such as feature flags, deprecated API endpoints, or legacy configuration options must not undermine the effectiveness of the security fix. The security exception described in this document takes precedence where these goals conflict.
 
 *   CLI	
     *   Add a new command and keep the existing command. Prompt users of the old command that it is deprecated and encourage them to use the new one.
@@ -64,40 +70,68 @@ We also want to set up guidelines for deprecating features and announcing those 
 
 ### How to announce a breaking change in a PR
 
-According to https://www.conventionalcommits.org/en/v1.0.0/#specification to announcing a breaking change in a commit message an `!` is added to the prefix just before the colon, such as `feat!: replace old charts with different ones`. Reviewers should only allow this to be merged when the next release planned is a breaking change or if the author was able to make sufficient changes after feedback from reviewers to make the PR backward compatible. Also a `risk:breaking-change` tag should be added to the PR. This change should be notated in the changelog.
+According to the [Conventional Commits specification](https://www.conventionalcommits.org/en/v1.0.0/#specification), a breaking change is indicated in a commit message by adding an ! to the prefix just before the colon, such as `feat!: replace old charts with different ones`. Breaking changes should continue to be identified as such in commit messages and PR labels, regardless of whether they require a major version increment.
+
+Reviewers should only allow breaking changes to be merged when they are targeting a planned major release or qualify for the security exception described in this document. Wherever possible, reviewers should encourage authors to make changes backward compatible.
+
+A `risk:breaking-change` label should be added to the PR, and the change should be documented in the changelog. For security fixes developed under embargo, these public notifications should be coordinated with the security disclosure process.
 
 PR reviewers should also be diligent when looking at the code to identify if there are any breaking changes in the PR and make suggestions and recommendations to the author to label the PR as breaking if they feel it is warranted or even better, to make the code backward compatible.
 
-A “TODO” should be added in the code with a greppable tag of “TODO: DEPRECATION” with any helpful instructions for what code needs to be changed or removed in order to remove the functionality at the next major version. Keep in mind that someone else other than the author may be removing the functionality at a later date, so clear instructions are helpful.
+A TODO: DEPRECATION marker should be added in the code with instructions describing what needs to be changed or removed when the deprecation period ends, including the intended removal version when known. Keep in mind that someone other than the original author may be removing the functionality, so clear instructions are helpful.
 
-`UPDATING.md` should be updated with a “Deprecated” section for each release, and for major bumps, a “Breaking Change” section should be added. This document adds more context than what we can get from the PR commit message, and will be partially copied into the changelog. The full format of the changelog with deprecation and breaking change notifications is TBD. 
+`UPDATING.md` should include a “Deprecated” section for any release introducing deprecations and a “Breaking Changes” section for any release introducing breaking changes, regardless of whether it is a major, minor, or patch release. This document should provide additional context beyond the PR commit message, including any necessary migration instructions. Relevant information should also be incorporated into the changelog and release notes.
 
 ### How to announce deprecations to users
 
-The changelog should contain information about features that are deprecated, and clearly notate when it is going to be permanently removed. I.e., “The feature flag “ANIMATED_WINDOWS” has been deprecated and will be removed in the 2.0 release. 
+The changelog should contain information about features that are deprecated, and clearly indicate when it is going to be permanently removed. I.e., "The feature flag “ANIMATED_WINDOWS” has been deprecated and will be removed in the 2.0 release." 
 
-We should be able to automatically pull this from UPDATING.MD into the changelog. 
+We should be able to automatically pull this from `UPDATING.md` into the changelog. 
 
 When possible, it is encouraged to log a message to users when they are using a feature that is deprecated, and let them know that the feature will be removed soon. CLI logs are a good example.
 
 We should try to give users a sufficient amount of time between deprecating and removing functionality, to allow them to update their integrations.
 
-### How to announce breaking changes to contributors
+Security fixes qualifying for the security exception are not subject to a minimum deprecation or advance notice period when delaying the removal of functionality would leave users exposed to a vulnerability.
 
-The changelog for the major version bumps should contain information about any necessary changes that users will need to make to their codebase, integrations, databases, or charts before upgrading so that there are no interruptions in their usage of the platform. We can continue to point contributors to UPDATING.MD for more specific information on how to make the update. The release notes should also mention deprecations and breaking changes, but likely with less technical information, so it may be a subset of what is communicated in the changelog.
+### How to announce breaking changes to users and contributors
+
+The changelog for any release containing breaking changes should describe the changes and any actions users need to take to their codebase, configurations, integrations, databases, or charts before upgrading.
+
+`UPDATING.md` should provide detailed migration instructions. Release notes should also highlight deprecations and breaking changes, potentially with less technical detail.
+
+Breaking changes introduced under the security exception should be prominently identified in the release notes, changelog, and associated security advisory, including the reason for the incompatibility and any required migration steps.
 
 ### How to implement breaking changes upon a major version bump
 
-Just before a major version branch/rc branch is cut, a commit (or multiple commits) should be merged into master that remove(s) any deprecated features/flags/backward incompatible changes. This sweep through the code and changelog for deprecated features ensures that we keep our code clean and are diligent about removing deprecated functionality on each major version bump. If the changelog is well documented with deprecation notes, we should be able to find what needs to be removed from that list. 
+Before a planned major release branch or release candidate branch is cut, contributors should review previously announced deprecations and merge the removal of functionality scheduled for that release into `master`.
 
-### What if something is inadvertently added to a minor or patch release that is a breaking change?
+The changelog, `UPDATING.md`, and `TODO: DEPRECATION` markers should serve as references for this process.
 
-If a breaking change is released, a patch fix should be released as soon as possible correcting/reverting the breaking change and a note for the affected version in the changelog should highlight that a breaking change is in that release, and encourage users to take the next patched version.
+A major version increment does not automatically require the removal of all deprecated functionality. Deprecation timelines should be respected independently of version increments, and unrelated breaking changes should not be introduced solely because a major release is being cut.
 
-### What if a security issue requires a change that is a breaking change?
+### What if a breaking change is unintentionally introduced in a minor or patch release?
 
-Security fixes with a breaking change should always go into the next release as a major version. If necessary, this can happen quickly if it is just cherry picked onto the last version, with a major version bump. Security fixes that are backward compatible should go with the next release or as a patch on the last release. If the fix is backward compatible and the next release is a major version (as if the security issue was detected as we were building the next major version), then we should also backport the security fix to the last release as well so that we can fix the issue for people who have Superset pinned to the last major (or minor) version, and don't notice that there is a security fix/issue.
+If an unintended breaking change is released, a patch release should be issued as soon as reasonably possible to correct the change or restore backward compatibility. The changelog for the affected release should highlight the incompatibility and encourage users to upgrade to the corrected version.
 
-### What if a breaking change gets introduced into a release as a bug?
+Restoring previously supported behavior does not require a major version increment.
 
-If a breaking change is introduced into a minor or patch release that is considered a bug, fix the bug as soon as possible in the next patch or minor release. You do not need to do anything to make that release a major version.
+Intentional breaking changes introduced under the security exception are not subject to this requirement, and corrective changes must not reintroduce a security vulnerability.
+
+### Security exceptions to Semantic Versioning
+
+Security fixes should preserve backward compatibility whenever reasonably possible. However, when a vulnerability cannot reasonably be remediated without introducing a breaking change, that change may be included in a minor or patch release of a supported release branch..
+
+The following principles apply:
+
+- Breaking changes must be limited to those necessary to remediate the vulnerability.
+- Unrelated breaking changes must not be included under this exception.
+- Security fixes should be backported to affected, supported release branches wherever reasonably possible, regardless of whether the fix introduces a breaking change.
+- Breaking changes introduced under this exception must be prominently documented in , the changelog, release notes, and associated security advisories, including any necessary migration instructions.
+- Documentation and public communications must follow the project's coordinated security disclosure process.
+- Security fixes should not be delayed solely to accommodate a planned major release or deprecation schedule.
+
+A major version release remains an option when appropriate, but is not required solely because a security fix introduces a breaking change.
+
+This exception is intended to ensure that users can remain on supported release branches without having to undertake an unrelated major version upgrade to remain secure. It does not establish a general precedent for introducing breaking changes in minor or patch releases.
+
