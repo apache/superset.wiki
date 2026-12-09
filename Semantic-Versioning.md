@@ -4,7 +4,7 @@ This document defines what constitutes a breaking change in Superset, how to com
 
 The goal is to minimize breaking changes, maintain backward compatibility wherever possible, and group planned breaking changes together in major releases. Requirements to defer breaking changes until a major release are subject to the security exception described in this document.
 
-Major version increments communicate planned compatibility boundaries and do not necessarily signify major feature milestones. Feature announcements and flagship release communications are independent of semantic version numbering. Feature announcements and flagship release communications are independent of semantic version numbering.
+Major version increments should remain intentional, planned milestones in Superset's development. The security exception allows us to address vulnerabilities promptly without unnecessarily disrupting the planned major release cadence, advancing deprecation timelines, or shortening the support lifecycle of existing releases. Feature announcements and flagship release communications are independent of semantic version numbering.
 
 ### What is a breaking change?
 
