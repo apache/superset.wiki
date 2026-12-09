@@ -24,7 +24,7 @@ Our releases are categorized as major, minor, and patch releases, following our 
 
 Major releases typically introduce planned breaking changes and are denoted by an increment in the first segment of the version number (e.g., from 6.1.0 to 7.0.0). These changes may affect workflows, user interfaces, underlying architecture, database schemas, APIs, or other compatibility surfaces defined in our Semantic Versioning policy.
 
-Major releases may also include significant new features and enhancements, but the magnitude of a release's features does not determine whether it requires a major version increment. Feature announcements and flagship release communications are independent of semantic version numbering.
+Major releases are intentional, planned milestones that may include significant new features, enhancements, and breaking changes. The security exception in our Semantic Versioning policy allows us to preserve this planned release cadence without requiring an unplanned major version increment to address a security vulnerability.
 
 To create a planned major release of Superset we follow a three-step process:
 
@@ -64,7 +64,7 @@ To successfully validate the release, we follow [Apache's voting process](https:
 
 Minor releases, also known as incremental releases, typically introduce backward-compatible new features, enhancements, bug fixes, or security updates. They are denoted by an increment in the second segment of the version number (e.g., from 7.0.0 to 7.1.0) and aim to improve the software's functionality, stability, and security.
 
-Minor releases do not introduce breaking changes except as permitted under the security exception in our Semantic Versioning policy. Minor releases may contain significant new features and may be celebrated as flagship releases.
+Minor releases do not introduce breaking changes except as permitted under the security exception in our Semantic Versioning policy.
 
 We use the [SIPs (Superset Improvement Proposals)](https://github.com/orgs/apache/projects/170) board to track which features are planned for each minor version. Since minor releases do not introduce breaking changes outside of the security exception, their management process is simpler than that of major releases. They don't have specific boards to gather consensus and no concept of breaking windows. Once we make the master cut to create the release, we follow the same steps outlined in [Generate the release](#generate-the-release).
 
@@ -119,7 +119,7 @@ In addition to formalizing the distribution platforms that are officially suppor
 
 Superset major releases will follow a time-based schedule to provide predictability and a regular cadence of updates. Keep in mind that we may delay or accelerate a release, or even alter its scope, due to special circumstances such as critical fixes. Minor and patch releases won't follow a specific schedule and can be made when necessary by community members.
 
-Security releases may be made outside the planned release schedule, and significant feature milestones may be announced independently of the major release cadence. Security fixes that qualify under the security exception in our Semantic Versioning policy do not require a major version increment.
+Security releases may be made outside the planned release schedule. Security fixes that qualify under the security exception in our Semantic Versioning policy do not require a major version increment, allowing us to address vulnerabilities without disrupting the planned major release cadence.
 
 Version | State | First Release | EOL/Terminated
 -- | -- | -- | --
