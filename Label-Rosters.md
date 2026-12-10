@@ -76,3 +76,15 @@ Students in the UTSC 2026 course.
 - LucasP4321
 - eliu0412
 - erickweon
+- Justinz8
+- zsspan
+- elizabeth-ilina
+- JasjotBenipal
+- janeloww
+- jarvis492
+- Psyduck100
+- janifkader
+- tabousherif
+- MustafaTimbawala
+- scientistbodybuilder
+- Mark-Onopchenko
