@@ -90,3 +90,7 @@ Students in the UTSC 2026 course.
 - Mark-Onopchenko
 - nisithd
 - bzyjin
+- isavelasq
+- peteryan1019
+- QJLiAndrew
+- SleepySchedule
