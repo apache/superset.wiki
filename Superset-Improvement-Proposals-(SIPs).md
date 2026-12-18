@@ -6,28 +6,13 @@ The SIP process itself is defined in [SIP-0](https://github.com/apache/superset/
 
 **Contents**
 
-* [Approved, awaiting implementation](#approved-awaiting-implementation) (11)
+* [Approved, awaiting implementation](#approved-awaiting-implementation) (10)
 * [In development](#in-development) (29)
-* [Implemented](#implemented) (73)
+* [Implemented](#implemented) (76)
 
 ## Approved, awaiting implementation
 
 _Passed a vote; implementation has not substantially started._
-
-### SIP-99C: Proposal for model and business validation
-**Stage:** [RESULT][VOTE] Approved · **Proposed:** 2023 · [#25828](https://github.com/apache/superset/issues/25828)
-
-Part of the SIP-99 series, this sets where validation belongs. Validation should happen at the lowest possible level, in order of preference: database constraints (UNIQUE, FOREIGN KEY, CHECK), then SQLAlchemy `validates()`, then DAOs, then Commands. DAOs and Commands should mainly validate business rules such as ownership and access control. Code should "ask for forgiveness, not permission": attempt the write inside `try`/`except` and rely on constraints, rather than checking first, which is redundant and racy. `BaseCommand.validate()` is to be removed in favor of validating in place during `run()`, and validation must not mutate Command state. The plan includes a wiki page of rules and PRs fixing existing violations.
-
-### SIP-99D: Proposal for consolidating Command/DAO create, update, and upsert operations
-**Stage:** [RESULT][VOTE] Approved · **Proposed:** 2023 · [#25830](https://github.com/apache/superset/issues/25830)
-
-Part of the SIP-99 series, this decides to merge separate create and update Commands and DAOs into a single upsert operation. Create and update logic differed mainly by the presence of a primary key, yet existed as near-duplicate classes (for example the RLS rule and chart Commands) that had drifted into subtle, unexplained inconsistencies. The upsert should use SQLAlchemy's `session.merge()` to distinguish inserts from updates, and Commands and DAOs should support bulk upserts, following the earlier consolidation of `BaseDAO.delete` and `bulk_delete`. As with the rest of SIP-99, the plan was a wiki page of rules, PRs fixing existing code, and new code following the pattern.
-
-### SIP-113: Calendar Heatmap Improvement
-**Stage:** [RESULT][VOTE] Approved · **Proposed:** 2023 · [#26229](https://github.com/apache/superset/issues/26229)
-
-Adds control over the color scale range of the Calendar Heatmap chart, which the underlying cal-heatmap library supports but Superset did not expose. Without it, two heatmaps over different periods can look alike while using different color scales, which invites misreading. A new required `Metric Range` control offers `Automatic` (the default, keeping prior behavior) or `Manual`, which reveals integer inputs for the range start and end.
 
 ### SIP-127: User Preferences
 **Stage:** [RESULT][VOTE] Approved · **Proposed:** 2024 · [#28047](https://github.com/apache/superset/issues/28047)
@@ -68,6 +53,16 @@ SIP-187's MCP tools were backend-only, which made live, on-screen edits awkward.
 **Stage:** [RESULT][VOTE] Approved · **Proposed:** 2026 · [#44353](https://github.com/apache/superset/issues/44353)
 
 SQL Lab's left sidebar was a single hardcoded panel that extensions could not add to. The SIP turns it into an icon rail with one active panel at a time, built on a generic primitive in the `views` module rather than a SQL Lab-specific API: `views.registerViewContainer(location, { id, name, icon, order })` registers a rail slot, and the existing `views.registerView` can target that container's id, mirroring VS Code's viewsContainers and views. The built-in Explorer and Settings register through the same public API, and users can reorder or hide items. Registering a view at an unknown location, or a duplicate container id, is rejected with a warning and an inert `Disposable` rather than thrown. With no extensions the layout is unchanged.
+
+### SIP-230: Proposal for an optional download reason on data exports
+**Stage:** [RESULT][VOTE] Approved · **Proposed:** 2026 · [#44512](https://github.com/apache/superset/issues/44512)
+
+Adds an opt-in `REQUIRE_DOWNLOAD_REASON` config setting (default `False`) that asks users why they're downloading data before a CSV or XLSX export from Explore, a dashboard, or SQL Lab, so the reason lands in the Action Log next to the export event. With it on, the CSV/XLSX export endpoints reject a request without a non-blank `download_reason` parameter with a SIP-40 `400` error, and scheduled reports fill in `Scheduled report: <name> (id=<id>)` themselves so they keep working. JSON, image, and PDF exports aren't affected. It's a regular config key rather than a feature flag, since it's a long-lived deployment policy and the flag list should stay short, and nothing new is stored: no new table, because the event logger already records the parameter. API clients calling the export endpoints have to pass the reason once an operator turns the setting on. Reference implementation: #44499.
+
+### SIP-246: Proposal for separating what a data source is from how it is explored
+**Stage:** [RESULT][VOTE] Approved · **Proposed:** 2026 · [#46736](https://github.com/apache/superset/issues/46736)
+
+Agrees that each explorable source (saved datasets, SQL Lab queries, semantic views) declares once what it supports, and every screen reads that declaration instead of checking what kind of source it is. No source, datasets included, is the template for the others. So new code shouldn't decide what to show or send with checks like `is_semantic_view` or `type === 'query'`; it should read the source's declared operations. The only code approved so far is step 1: an optional, additive `operations` list on the datasource-info endpoint (draft [#46592](https://github.com/apache/superset/pull/46592)), with no migration, SDK, permission, or behavior change. The proposed operations are `RAW_ROWS`, `ADHOC_METRICS`, `ROW_SAMPLE`, `FILTERED_ROWS`, and `SQL_HANDOFF`, each named for what the source does rather than the screen that uses it, and a missing list means unknown, not supported. Operations say what a source can do, not who may do it, so row-level security stays separate. Splitting `Explorable` into smaller roles, shared request validation, and other sources are left to later proposals.
 
 ## In development
 
@@ -123,6 +118,16 @@ Part of the SIP-99 series, this primer sets out how to use SQLAlchemy sessions c
 
 Part of the SIP-99 series, this decides that Commands, not DAOs, own the database transaction and represent the "unit of work", reaffirming SIP-35. DAOs must not commit or roll back; Commands frame their work with `db.session.begin_nested()` so operations commit or roll back atomically and Commands can be chained. Where no Command exists, the REST endpoint serves as the atomic unit. SQLAlchemy event handlers are discouraged; when used, they must share the mapped instance's session rather than opening their own, and business logic in them should move to the database or Command layer. Tests should run inside a nested transaction that is rolled back on teardown. Flask-AppBuilder's own explicit commits need to be neutralized or changed upstream.
 
+### SIP-99C: Proposal for model and business validation
+**Stage:** In Development · **Proposed:** 2023 · [#25828](https://github.com/apache/superset/issues/25828)
+
+Part of the SIP-99 series, this sets where validation belongs. Validation should happen at the lowest possible level, in order of preference: database constraints (UNIQUE, FOREIGN KEY, CHECK), then SQLAlchemy `validates()`, then DAOs, then Commands. DAOs and Commands should mainly validate business rules such as ownership and access control. Code should "ask for forgiveness, not permission": attempt the write inside `try`/`except` and rely on constraints, rather than checking first, which is redundant and racy. `BaseCommand.validate()` is to be removed in favor of validating in place during `run()`, and validation must not mutate Command state. The plan includes a wiki page of rules and PRs fixing existing violations.
+
+### SIP-99D: Proposal for consolidating Command/DAO create, update, and upsert operations
+**Stage:** In Development · **Proposed:** 2023 · [#25830](https://github.com/apache/superset/issues/25830)
+
+Part of the SIP-99 series, this decides to merge separate create and update Commands and DAOs into a single upsert operation. Create and update logic differed mainly by the presence of a primary key, yet existed as near-duplicate classes (for example the RLS rule and chart Commands) that had drifted into subtle, unexplained inconsistencies. The upsert should use SQLAlchemy's `session.merge()` to distinguish inserts from updates, and Commands and DAOs should support bulk upserts, following the earlier consolidation of `BaseDAO.delete` and `bulk_delete`. As with the rest of SIP-99, the plan was a wiki page of rules, PRs fixing existing code, and new code following the pattern.
+
 ### SIP-110: Proposal for Alert & Report Modal with Dashboard Filters and Tabs
 **Stage:** In Development · **Proposed:** 2023 · [#26183](https://github.com/apache/superset/issues/26183)
 
@@ -137,11 +142,6 @@ Redesigns the SQL Lab left sidebar around a tree view. Collapsing the sidebar hi
 **Stage:** In Development · **Proposed:** 2024 · [#26390](https://github.com/apache/superset/issues/26390)
 
 Adds Google Sheets as an export target for SQL Lab results and chart reports, and introduces a small framework for future export methods. In SQL Lab, "Download to CSV" becomes an "Export" dropdown; a new frontend page performs the export and opens the sheet, and reports gain a "Send as Google Sheets link" option. New endpoints are added under `/api/v1/sqllab/export/<client_id>/`, with a format-specific CSV route alongside the existing one. The feature is gated by the `GOOGLE_SHEETS_EXPORT` flag, configured with a service account, and installed through an optional `superset[gsheets-export]` extra that adds the MIT-licensed `gspread` package. No migrations are required.
-
-### SIP-130: Migrating from Mapbox to MapLibre
-**Stage:** In Development · **Proposed:** 2024 · [#28356](https://github.com/apache/superset/issues/28356)
-
-Moves map visualizations off Mapbox GL JS, which became closed source, to MapLibre GL JS, its BSD-licensed open source fork. The decision is to build new map plugins using MapLibre and deck.gl, written in TypeScript on the newer chart data API, and to deprecate the legacy Mapbox plugin and legacy deck.gl preset. Code not covered by the BSD license may not be backported from Mapbox to MapLibre. Specific plugin changes are left to later SIPs, and existing charts on deprecated plugins would need to be rebuilt or, preferably, migrated. kepler.gl, Leaflet, and deck.gl with Leaflet were considered, but MapLibre was judged the simpler migration.
 
 ### SIP-149: Proposal for Kubernetes Operator for Apache Superset
 **Stage:** In Development · **Proposed:** 2024 · [#31408](https://github.com/apache/superset/issues/31408)
@@ -182,11 +182,6 @@ Embedded dashboards using guest tokens could not pass per-user context into data
 **Stage:** In Development · **Proposed:** 2025 · [#34162](https://github.com/apache/superset/issues/34162)
 
 Following SIP-151, this SIP made SQL Lab the first host for Superset's extension architecture, modeled on VS Code extensions, and adopted the term "extensions" in place of "plugins." Its guiding principles: a lean core where built-in features use the same APIs as extensions, explicit and documented contribution points declared in an `extension.json` manifest, versioned semver APIs, lazy activation, and reuse of the same patterns across other modules. Shared building blocks live in `@apache-superset/core` (frontend) and `apache-superset-core` (backend), and a `apache-superset-extensions-cli` scaffolds, builds and bundles extensions into `.supx` packages loaded via Webpack Module Federation. Extensions should depend on these core packages and contribution points, not on Superset internals.
-
-### SIP-178: Proposal for Migrating Superset E2E Test Framework from Cypress to Playwright
-**Stage:** In Development · **Proposed:** 2025 · [#34197](https://github.com/apache/superset/issues/34197)
-
-The Cypress E2E suite was flaky, slow and costly to maintain, and Cypress's commercialization (paywalled parallelism, gated tooling) raised long-term concerns. The SIP decided to fully replace Cypress with Playwright for end-to-end testing, after first auditing the suite and relocating tests that are not true end-to-end workflows to unit or component layers. Both frameworks run in CI during the transition, core workflows (Explore, dashboards, SQL Lab, auth) are ported first, and Cypress is then removed. Rule for contributors: new E2E tests are written in Playwright, not Cypress, and checks that are not real end-to-end flows belong in unit or component tests.
 
 ### SIP-182: Semantic Layer Support in Apache Superset
 **Stage:** In Development · **Proposed:** 2025 · [#35003](https://github.com/apache/superset/issues/35003)
@@ -502,6 +497,11 @@ Formalizes Superset's release process in a wiki page. Releases follow SemVer as 
 
 Introduces a global, read-only logging context stored on Flask's `g`, populated by a `@logs_context` decorator, so modules can log identifiers such as `execution_id`, `slice_id`, `dashboard_id`, or `report_schedule_id` without passing them down through unrelated code. Rules: store only resource IDs; never rely on a value being present, always with a fallback; treat values as read-only once set; and use them only for logging, never to pass data a module needs to function or to return in API responses. Values should be added through the decorator, whose allowed list defines what may appear. The Flask request object was rejected because Celery tasks also need to log.
 
+### SIP-113: Calendar Heatmap Improvement
+**Stage:** Implemented / Done · **Proposed:** 2023 · [#26229](https://github.com/apache/superset/issues/26229)
+
+Adds control over the color scale range of the Calendar Heatmap chart, which the underlying cal-heatmap library supports but Superset did not expose. Without it, two heatmaps over different periods can look alike while using different color scales, which invites misreading. A new required `Metric Range` control offers `Automatic` (the default, keeping prior behavior) or `Manual`, which reveals integer inputs for the range start and end.
+
 ### SIP-117: Improve SQL parsing
 **Stage:** Implemented / Done · **Proposed:** 2024 · [#26786](https://github.com/apache/superset/issues/26786)
 
@@ -516,6 +516,11 @@ Brings time comparison to the Table chart, following similar work on Big Number.
 **Stage:** Implemented / Done · **Proposed:** 2024 · [#27645](https://github.com/apache/superset/issues/27645)
 
 Adopts ag-grid (the MIT-licensed `ag-grid-community` and `ag-grid-react`) to replace Ant Design table components for data tables. Users wanted column resizing, pinning, hiding, and multi-column sorting, which the Ant table did not support reliably. Existing component props are remapped onto ag-grid without interface changes. Migration starts with the SQL Lab results table (FilterableTable), then the Explore results preview (TableCollection), then tables in chart plugins such as the pivot table. Styling is based on ag-grid's quartz theme: grids are wrapped in the `.ag-theme-quartz` class and customized by overriding ag-grid CSS variables from Superset theme values, rather than with ad hoc styles.
+
+### SIP-130: Migrating from Mapbox to MapLibre
+**Stage:** Implemented / Done · **Proposed:** 2024 · [#28356](https://github.com/apache/superset/issues/28356)
+
+Moves map visualizations off Mapbox GL JS, which became closed source, to MapLibre GL JS, its BSD-licensed open source fork. The decision is to build new map plugins using MapLibre and deck.gl, written in TypeScript on the newer chart data API, and to deprecate the legacy Mapbox plugin and legacy deck.gl preset. Code not covered by the BSD license may not be backported from Mapbox to MapLibre. Specific plugin changes are left to later SIPs, and existing charts on deprecated plugins would need to be rebuilt or, preferably, migrated. kepler.gl, Leaflet, and deck.gl with Leaflet were considered, but MapLibre was judged the simpler migration.
 
 ### SIP-138: Proposal for Slack file upload V2 integration for Alerts and Reports
 **Stage:** Implemented / Done · **Proposed:** 2024 · [#29263](https://github.com/apache/superset/issues/29263)
@@ -546,6 +551,11 @@ Columns in the Explore datasource panel appeared in whatever order the database 
 **Stage:** Implemented / Done · **Proposed:** 2025 · [#33441](https://github.com/apache/superset/issues/33441)
 
 `src/components/` had become an unstructured mix of UI primitives, Ant Design wrappers and app-specific components, which forced plugins to depend on `antd` and on the main app. The SIP moved reusable, app-independent components into a published `@superset-ui/core/components` package, colocated with `@superset-ui/core/theme`, with a single flat export namespace (no nested category folders). App-specific components that touch Redux, routes or other app modules stay in `src/components/`. The rule for developers: packages and plugins must not import `antd` directly; they use the primitives from `@superset-ui/core/components`, and new native components must be themable, ideally by building on the antd-derived components in that package.
+
+### SIP-178: Proposal for Migrating Superset E2E Test Framework from Cypress to Playwright
+**Stage:** Implemented / Done · **Proposed:** 2025 · [#34197](https://github.com/apache/superset/issues/34197)
+
+The Cypress E2E suite was flaky, slow and costly to maintain, and Cypress's commercialization (paywalled parallelism, gated tooling) raised long-term concerns. The SIP decided to fully replace Cypress with Playwright for end-to-end testing, after first auditing the suite and relocating tests that are not true end-to-end workflows to unit or component layers. Both frameworks run in CI during the transition, core workflows (Explore, dashboards, SQL Lab, auth) are ported first, and Cypress is then removed. Rule for contributors: new E2E tests are written in Playwright, not Cypress, and checks that are not real end-to-end flows belong in unit or component tests.
 
 ### SIP-185: Proposal for Chart Customization / Dynamic Group By in Dashboards
 **Stage:** Implemented / Done · **Proposed:** 2025 · [#35158](https://github.com/apache/superset/issues/35158)
