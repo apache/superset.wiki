@@ -1,4 +1,4 @@
-This page is read by CI. When someone opens a pull request or an issue, the [author labeler workflow](https://github.com/apache/superset/blob/master/.github/workflows/author-labeler.yml) fetches this page and applies a label if the author's GitHub handle is listed under it.
+This page is read by CI. When someone opens a pull request or an issue, the [wiki labeler workflow](https://github.com/apache/superset/blob/master/.github/workflows/wiki-labeler.yml) fetches this page and applies a label if the author's GitHub handle is listed under it.
 
 Edits here take effect within a few minutes, with no pull request needed. The page history is the audit trail. See [Labeling Automation](https://github.com/apache/superset/wiki/Labeling-Automation) for the other pages that drive labels.
 

@@ -4,7 +4,7 @@ Some of the labels on Apache Superset pull requests and issues are applied autom
 
 | Page | What it controls | Workflow |
 |---|---|---|
-| [Label Rosters](https://github.com/apache/superset/wiki/Label-Rosters) | Labels applied to PRs and issues based on who opened them, for example `utsc2026` for students in the UTSC 2026 course | [author-labeler.yml](https://github.com/apache/superset/blob/master/.github/workflows/author-labeler.yml) |
+| [Label Rosters](https://github.com/apache/superset/wiki/Label-Rosters) | Labels applied to PRs and issues based on who opened them, for example `utsc2026` for students in the UTSC 2026 course | [wiki-labeler.yml](https://github.com/apache/superset/blob/master/.github/workflows/wiki-labeler.yml) |
 | [Audit Hold Paths](https://github.com/apache/superset/wiki/Audit-Hold-Paths) | `hold:audit-*` labels applied to PRs that change sensitive paths (CI workflows, CI scripts, `.asf.yaml`, maps, the extensions API, default config). These block merging until a reviewer removes them. | [wiki-labeler.yml](https://github.com/apache/superset/blob/master/.github/workflows/wiki-labeler.yml) |
 | [Path Labels](https://github.com/apache/superset/wiki/Path-Labels) | Informational labels applied to PRs by the files they change: `risk:*`, `dependencies:*`, `i18n:*`, `doc`, `api` and the sub-project labels. These do not block merging. | [wiki-labeler.yml](https://github.com/apache/superset/blob/master/.github/workflows/wiki-labeler.yml) |
 
