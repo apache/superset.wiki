@@ -1,6 +1,6 @@
 This page is read by CI. When a pull request changes a file matching one of the paths below, the [wiki labeler workflow](https://github.com/apache/superset/blob/master/.github/workflows/wiki-labeler.yml) adds the `hold:audit-*` label for that section. Any `hold` label blocks merging until someone removes it.
 
-Removing the label is how a reviewer says "I checked this specific risk". It is not a formality to clear once the rest of the review looks fine. The label comes back only if a later push changes a file under that label's paths, and it drops off by itself if the PR stops touching those paths.
+Removing the label is how a reviewer says "I checked this specific risk". It is not a formality to clear once the rest of the review looks fine. The label comes back only if a later push changes what the PR itself changes under that label's paths. Merging or rebasing onto `master` doesn't bring it back. This applies only when someone other than the PR's author removes the label; if the author removes it, it comes back on the next push. The label also drops off by itself if the PR stops touching those paths.
 
 Edits here take effect within a few minutes, with no pull request needed. The page history is the audit trail. See [Labeling Automation](https://github.com/apache/superset/wiki/Labeling-Automation) for the other pages that drive labels.
 
