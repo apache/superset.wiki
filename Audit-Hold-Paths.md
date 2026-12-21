@@ -44,6 +44,8 @@ Reviewers:
 
 These scripts run directly in CI with the job's full permissions, so a change here is a change to the CI environment. Check for new fetch-and-run of unpinned remote content, secrets or tokens being echoed or logged, and shell injection through unsanitized input.
 
+Scripts that look like local developer tools can still be CI scripts. For example, `scripts/erd/erd.py` (the ERD generator) runs on `master` in `superset-docs-deploy.yml`, in the same job that later checks out `apache/superset-site` with a write token and pushes to it. A change there could write files the later steps pick up (git config, hooks, `docs/` build inputs), so review it like any other CI script. Before narrowing these paths, check `.github/workflows/` for every script the workflows run (`git grep -n scripts/ .github/`).
+
 Paths:
 - `scripts/**`
 
