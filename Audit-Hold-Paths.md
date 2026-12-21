@@ -19,15 +19,10 @@ Edits here take effect within a few minutes, with no pull request needed. The pa
 
 GitHub Actions supply-chain risk. Check that no workflow gains broader `permissions:` than it needs, third-party actions are pinned to a full commit SHA, no untrusted PR input (title, body, branch name, fork code) reaches a `run:` step or a template expression, `pull_request_target` / `workflow_run` jobs never run fork code with a writable token, and `zizmor` passes or any ignore is justified inline.
 
+This section covers everything under `.github/`, including templates and repository config files.
+
 Paths:
-- `.github/workflows/**`
-- `.github/actions/**`
-- `.github/scripts/**`
-- `.github/tools/**`
-- `.github/sip-steward/**`
-- `.github/dependabot.yml`
-- `.github/renovate.json`
-- `.github/labeler.yml`
+- `.github/**`
 
 Reviewers:
 - @villebro
