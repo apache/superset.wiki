@@ -7,7 +7,7 @@ Edits here take effect within a few minutes, with no pull request needed. The pa
 * Each `## heading` below the line is a label name, exactly as it appears on GitHub.
 * Each list item under a heading is one GitHub handle. A leading `@` is optional and case does not matter.
 * Anything that is not a heading or a list item is ignored, so notes between entries are fine.
-* A label is only applied if it is also on the allowlist in the workflow file. Adding handles to an existing section needs nothing else. Adding a new section needs a one-line pull request to add the label to that allowlist. This stops a wiki edit from applying labels that trigger other automation, such as `hold` labels.
+* A label is only applied if it is also on the allowlist in [`.github/scripts/wiki-labels.js`](https://github.com/apache/superset/blob/master/.github/scripts/wiki-labels.js). Adding handles to an existing section needs nothing else. Adding a new section needs a one-line pull request to add the label to that allowlist. This stops a wiki edit from applying labels that trigger other automation, such as `hold` labels.
 * The workflow runs when a PR or issue is opened, so adding a handle does not label that person's earlier PRs or issues.
 
 ---
@@ -94,3 +94,39 @@ Students in the UTSC 2026 course.
 - peteryan1019
 - QJLiAndrew
 - SleepySchedule
+
+## preset-io
+
+People who work at Preset. Seeded from the public members of the preset-io GitHub org who opened a PR or issue here in the last 12 months; private members need adding by hand.
+
+- alexandrusoare
+- amaannawab923
+- aminghadersohi
+- Antonio-RiveroMartnez
+- ASolarers-Rodriguez
+- DamianPendrak
+- dpgaspar
+- drivaspreset
+- eschutho
+- fitzee
+- gabotorresruiz
+- geido
+- hughhhh
+- kasiazjc
+- kgabryje
+- mikebridge
+- mistercrunch
+- msyavuz
+- rebenitez1802
+- richardfogaca
+- rusackas
+- sadpandajoe
+- sha174n
+- Vitor-Avila
+- vitor-mechanic
+
+## TechAudit-BI
+
+People who work at TechAudit-BI. Seeded the same way.
+
+- shulepovalidiya
